@@ -2716,8 +2716,9 @@ details[open] > summary .hs-chevron {
   font-size: 18px;
   margin: 26px 0 0;
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: 10px;
+  gap: 2px 10px;
 }
 .dl-h4 span {
   font-family: var(--body);
@@ -2770,6 +2771,10 @@ details[open] > summary .hs-chevron {
 .dl-card table { width: 100%; border-top: 1px solid var(--hair); }
 .dl-age { color: var(--dim); }
 .dl-card thead th { padding-top: 6px; padding-bottom: 4px; }
+/* Badge and number columns shrink to their contents and the name takes the
+   rest, so the columns line up from one seller card to the next. */
+.dl-card .col-pos,
+.dl-card .num { width: 1%; white-space: nowrap; }
 .dl-ppg { font-weight: 700; }
 .dl-needs { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 14px 2px; }
 .dl-need {
@@ -2796,4 +2801,14 @@ details[open] > summary .hs-chevron {
 
 @media (max-width: 640px) {
   .dl-grid { grid-template-columns: 1fr; }
+  /* Phones drop .col-pos site-wide, but a rental shelf is read by position,
+     so these cards keep it and tighten the padding to fit five columns. */
+  .dl-card .col-pos { display: table-cell; }
+  .dl-card th,
+  .dl-card td { padding-left: 7px; padding-right: 7px; }
+  .dl-card th:first-child,
+  .dl-card td:first-child { padding-left: 14px; }
+  .dl-card th:last-child,
+  .dl-card td:last-child { padding-right: 14px; }
+  .dl-card td.player-name { white-space: normal; line-height: 1.25; }
 }
