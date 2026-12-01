@@ -1,0 +1,1776 @@
+<!doctype html>
+<html lang="en" style="--accent: #c41e2a">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0e13" />
+    <title>SnSAllStars | Dynasty Dashboard</title>
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="../static/fonts/barlow-condensed-700-latin.woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+
+    <header class="site-header">
+      <div class="masthead-top">
+        <h1><span class="wordmark">SnSAllStars</span></h1>
+        
+      <span class="phase-switch phase-switch-head">
+        
+          <a
+            href="../inseason/index.html"
+            class="on" aria-current="true"
+          >In-season</a>
+        
+          <a
+            href="../offseason/index.html"
+            
+          >Off-season</a>
+        
+      </span>
+    <button
+          type="button"
+          class="nav-burger"
+          id="nav-burger"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <p class="timestamp">
+          <span class="meta-tags"><span class="badge-meta"><span class="k">Format</span> <b>Superflex</b></span>
+            <span class="badge-meta"><span class="k">Values</span> <b>Raw</b></span>
+            <span class="badge-meta"><span class="k">Keepers</span> <b>Top 14</b></span>
+            <span class="badge-meta"><span class="k">Updated</span> <b>2026-12-01 21:57 UTC</b></span>
+          </span>
+        </p>
+      </div>
+      <nav id="site-nav">
+          <a
+            href="index.html"
+            
+          >Depth Charts</a>
+        
+          <a
+            href="writeups.html"
+            class="on"
+          >Season Writeups</a>
+        
+          <a
+            href="power-rankings.html"
+            
+          >Power Rankings</a>
+        
+          <a
+            href="upcoming-draft-board.html"
+            
+          >Upcoming Draft Board</a>
+        
+          <a
+            href="upcoming-pick-rankings.html"
+            
+          >2027 Pick Rankings</a>
+        
+          <a
+            href="hindsight.html"
+            
+          >Hindsight</a>
+        
+          <a
+            href="league-info.html"
+            
+          >League Info</a>
+        
+        
+      <span class="phase-switch phase-switch-drawer">
+        
+          <a
+            href="../inseason/index.html"
+            class="on" aria-current="true"
+          >In-season</a>
+        
+          <a
+            href="../offseason/index.html"
+            
+          >Off-season</a>
+        
+      </span>
+    
+      </nav>
+    </header>
+
+    <script>
+      // Drawer toggle. Scripted rather than a checkbox hack so the button
+      // carries real aria-expanded state; the <noscript> below leaves the nav
+      // open if this never runs, so the menu is never unreachable.
+      (function () {
+        var burger = document.getElementById("nav-burger");
+        var nav = document.getElementById("site-nav");
+        if (!burger || !nav) return;
+
+        function setOpen(open) {
+          burger.setAttribute("aria-expanded", String(open));
+          nav.classList.toggle("is-open", open);
+        }
+
+        burger.addEventListener("click", function () {
+          setOpen(burger.getAttribute("aria-expanded") !== "true");
+        });
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && burger.getAttribute("aria-expanded") === "true") {
+            setOpen(false);
+            burger.focus();
+          }
+        });
+      })();
+    </script>
+    <noscript>
+      <style>
+        #site-nav { display: flex !important; }
+        .nav-burger { display: none !important; }
+      </style>
+    </noscript>
+
+    
+      <section class="stat-strip">
+        <div class="stat">
+          <span class="k">Teams</span>
+          <span class="v">12</span>
+        </div>
+        
+          <div class="stat">
+            <span class="k">Most valuable asset</span>
+            <span class="v">
+              9,999
+              <small>Jaxon Smith-Njigba</small>
+            </span>
+          </div>
+        
+        
+          <div class="stat">
+            <span class="k">Biggest riser</span>
+            <span class="v delta-up">
+              +1368
+              <small>Emmett Johnson</small>
+            </span>
+          </div>
+        
+        
+          <div class="stat">
+            <span class="k">Biggest faller</span>
+            <span class="v delta-down">
+              -1056
+              <small>Deshaun Watson</small>
+            </span>
+          </div>
+        
+      </section>
+    
+
+    
+
+    <main>
+      
+  
+  <div class="wu-crumb">
+    <a href="writeups.html">&#8592; Season Writeups</a>
+    <span>Week 13 2026</span>
+  </div>
+
+  <article class="bw">
+
+    <header class="bw-hero">
+      <p class="bw-kicker">
+        <span>Deadline Special &#183; Week 13</span>
+        <span class="bw-kicker-rule"></span>
+        <span>SnSAllStars</span>
+      </p>
+      <h2>Eight days left. The bottom five are OPEN for business.</h2>
+      <p class="bw-standfirst">LADIES AND GENTLEMEN, the trade deadline is 9 December, it is EIGHT DAYS AWAY, and this league has five teams that should be picking up the phone. Emergency Room is 0–12 and sitting on Patrick Mahomes. Allen or Nothing is 4–8, and folks, it might be time to try the <em>Nothing</em>. At the top, OutForTheSeason has won six straight and could still use a quarterback and a receiver. Let's go shopping.</p>
+      <dl class="bw-facts">
+        
+          <div class="bw-fact"><dt>Trade deadline</dt><dd>9 Dec<small>before the first Week 14 game</small></dd></div>
+        
+          <div class="bw-fact"><dt>Sellers</dt><dd>5<small>the bottom five in the table</small></dd></div>
+        
+          <div class="bw-fact"><dt>Win streak</dt><dd>6<small>OutForTheSeason, second</small></dd></div>
+        
+          <div class="bw-fact"><dt>Emergency Room</dt><dd>0–12<small>phones are open</small></dd></div>
+        
+      </dl>
+    </header>
+      <section class="bw-section dl">
+        <h3 class="bw-h3">Eight days to the deadline</h3>
+        <p class="bw-intro">Here's how this works, folks. The trade deadline is <b>9 December</b>, before the first Week 14 game. The bottom five in the table are SELLERS, whether they know it or not, and below is the good stuff on each of their rosters: players 26 and up, the ones a contender wants for the stretch run, sorted by KTC value. Then every team still in it gets a shopping list: the rooms where its roster ranks seventh or worse right now, and the sellers who can fix them. We are MATCHMAKERS now. Let's go.</p>
+
+        <h4 class="dl-h4">For sale <span>the bottom five, and their veterans</span></h4>
+        <div class="dl-grid">
+          
+            <div class="dl-card dl-sell">
+              <div class="dl-head"><b>Emergency Room</b><span>0–12 &#183; 12th</span></div>
+              <p class="dl-note">Zero and twelve. ZERO. AND. TWELVE. The rebuild started the day Lamar left, and there are four quarterbacks and tight ends on this roster aged 29 or older doing absolutely nothing for a team that cannot win a game. Mahomes alone is 6,318 of KTC. Sell, baby. SELL.</p>
+              <table>
+                <tbody>
+                  
+                    <tr>
+                      <td class="player-name">Patrick Mahomes</td>
+                      <td class="col-pos"><span class="pos pos-qb">QB</span></td>
+                      <td class="num dl-age">31</td>
+                      <td class="num ktc">6,318</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Baker Mayfield</td>
+                      <td class="col-pos"><span class="pos pos-qb">QB</span></td>
+                      <td class="num dl-age">31</td>
+                      <td class="num ktc">3,420</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">T.J. Hockenson</td>
+                      <td class="col-pos"><span class="pos pos-te">TE</span></td>
+                      <td class="num dl-age">29</td>
+                      <td class="num ktc">3,039</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Dallas Goedert</td>
+                      <td class="col-pos"><span class="pos pos-te">TE</span></td>
+                      <td class="num dl-age">31</td>
+                      <td class="num ktc">2,450</td>
+                    </tr>
+                  
+                </tbody>
+              </table>
+            </div>
+          
+            <div class="dl-card dl-sell">
+              <div class="dl-head"><b>Extended Warranty</b><span>4–8 &#183; 11th</span></div>
+              <p class="dl-note">Four and eight, eleventh, and here's the twist: nobody in SnS has gained more dynasty value since 11 November, +2,704, led by Emmett Johnson. The rebuild is WORKING, folks. Which is exactly why Isaiah Likely, 26 and the best tight end on the block, should go to a contender for something younger.</p>
+              <table>
+                <tbody>
+                  
+                    <tr>
+                      <td class="player-name">Jayden Daniels</td>
+                      <td class="col-pos"><span class="pos pos-qb">QB</span></td>
+                      <td class="num dl-age">26</td>
+                      <td class="num ktc">6,538</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Isaiah Likely</td>
+                      <td class="col-pos"><span class="pos pos-te">TE</span></td>
+                      <td class="num dl-age">26</td>
+                      <td class="num ktc">5,042</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Michael Wilson</td>
+                      <td class="col-pos"><span class="pos pos-wr">WR</span></td>
+                      <td class="num dl-age">26</td>
+                      <td class="num ktc">3,873</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Jordan Mason</td>
+                      <td class="col-pos"><span class="pos pos-rb">RB</span></td>
+                      <td class="num dl-age">27</td>
+                      <td class="num ktc">2,707</td>
+                    </tr>
+                  
+                </tbody>
+              </table>
+            </div>
+          
+            <div class="dl-card dl-sell">
+              <div class="dl-head"><b>Allen or Nothing</b><span>4–8 &#183; 10th</span></div>
+              <p class="dl-note">Folks. FOLKS. The team is called Allen or Nothing. It is 4–8. The Allen part has been tried. Josh Allen is 30, he is worth 9,796, and he is the single most valuable player any seller owns. It might be time to try <em>Nothing</em>.</p>
+              <table>
+                <tbody>
+                  
+                    <tr>
+                      <td class="player-name">Josh Allen</td>
+                      <td class="col-pos"><span class="pos pos-qb">QB</span></td>
+                      <td class="num dl-age">30</td>
+                      <td class="num ktc">9,796</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Jonathan Taylor</td>
+                      <td class="col-pos"><span class="pos pos-rb">RB</span></td>
+                      <td class="num dl-age">27</td>
+                      <td class="num ktc">5,432</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Dak Prescott</td>
+                      <td class="col-pos"><span class="pos pos-qb">QB</span></td>
+                      <td class="num dl-age">33</td>
+                      <td class="num ktc">5,296</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Mike Evans</td>
+                      <td class="col-pos"><span class="pos pos-wr">WR</span></td>
+                      <td class="num dl-age">33</td>
+                      <td class="num ktc">3,406</td>
+                    </tr>
+                  
+                </tbody>
+              </table>
+            </div>
+          
+            <div class="dl-card dl-sell">
+              <div class="dl-head"><b>The Goonies</b><span>5–7 &#183; 9th</span></div>
+              <p class="dl-note">The unluckiest team in the league, and it isn't close: fourth-strongest roster right now, ninth in the table, and the most points against in SnS, 1,568.86. Selling Ja'Marr Chase at 26 would be a franchise-altering phone call. James Cook and Christian Watson, both 27, are the realistic ones.</p>
+              <table>
+                <tbody>
+                  
+                    <tr>
+                      <td class="player-name">Ja&#39;Marr Chase</td>
+                      <td class="col-pos"><span class="pos pos-wr">WR</span></td>
+                      <td class="num dl-age">26</td>
+                      <td class="num ktc">9,052</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Kenneth Walker III</td>
+                      <td class="col-pos"><span class="pos pos-rb">RB</span></td>
+                      <td class="num dl-age">26</td>
+                      <td class="num ktc">6,934</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">James Cook III</td>
+                      <td class="col-pos"><span class="pos pos-rb">RB</span></td>
+                      <td class="num dl-age">27</td>
+                      <td class="num ktc">6,364</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Christian Watson</td>
+                      <td class="col-pos"><span class="pos pos-wr">WR</span></td>
+                      <td class="num dl-age">27</td>
+                      <td class="num ktc">5,821</td>
+                    </tr>
+                  
+                </tbody>
+              </table>
+            </div>
+          
+            <div class="dl-card dl-sell">
+              <div class="dl-head"><b>Dirty Shorts</b><span>6–6 &#183; 8th</span></div>
+              <p class="dl-note">Six and six, a game behind sixth, and absolutely capable of talking itself into a run. It shouldn't: it has faced the second-most points in SnS and has the eleventh-best quarterbacks. Nico Collins, 27, is the prize at 5,582, and Justin Herbert at 28 is the kind of quarterback a contender pays up for.</p>
+              <table>
+                <tbody>
+                  
+                    <tr>
+                      <td class="player-name">Nico Collins</td>
+                      <td class="col-pos"><span class="pos pos-wr">WR</span></td>
+                      <td class="num dl-age">27</td>
+                      <td class="num ktc">5,582</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Justin Herbert</td>
+                      <td class="col-pos"><span class="pos pos-qb">QB</span></td>
+                      <td class="num dl-age">28</td>
+                      <td class="num ktc">4,843</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Blake Corum</td>
+                      <td class="col-pos"><span class="pos pos-rb">RB</span></td>
+                      <td class="num dl-age">26</td>
+                      <td class="num ktc">4,770</td>
+                    </tr>
+                  
+                    <tr>
+                      <td class="player-name">Chase Brown</td>
+                      <td class="col-pos"><span class="pos pos-rb">RB</span></td>
+                      <td class="num dl-age">26</td>
+                      <td class="num ktc">4,559</td>
+                    </tr>
+                  
+                </tbody>
+              </table>
+            </div>
+          
+        </div>
+
+        <h4 class="dl-h4">Shopping list <span>everyone else, and where they&#39;re thin</span></h4>
+        <div class="dl-grid">
+          
+            <div class="dl-card dl-buy">
+              <div class="dl-head"><b>Gronkamole and Chips</b><span>9–3 &#183; 1st</span></div>
+              <div class="dl-needs">
+                <span class="dl-need">Needs TE &#183; ranks 8</span>
+                
+              </div>
+              <p class="dl-note">First place at 9–3 and the most all-in roster in the league: nobody reads further toward now, −7.2. You're already pushing the chips in, so push the REST of them in. The one soft spot is tight end.</p>
+              
+                <ul class="dl-targets">
+                  
+                    <li><span class="pos pos-te">TE</span>
+                      <b>Isaiah Likely</b><span class="dl-meta">Extended Warranty &#183; 26 &#183; 5,042</span></li>
+                  
+                    <li><span class="pos pos-te">TE</span>
+                      <b>T.J. Hockenson</b><span class="dl-meta">Emergency Room &#183; 29 &#183; 3,039</span></li>
+                  
+                </ul>
+              
+            </div>
+          
+            <div class="dl-card dl-buy">
+              <div class="dl-head"><b>OutForTheSeason</b><span>8–4 &#183; 2nd</span></div>
+              <div class="dl-needs">
+                <span class="dl-need">Needs WR &#183; ranks 7</span>
+                <span class="dl-need">Needs QB &#183; ranks 7</span>
+                
+              </div>
+              <p class="dl-note">SIX STRAIGHT WINS and the most points in the league. The name is a lie and we love it. Quarterback and receiver both rank seventh, which for a team scoring like this is just greedy. But greedy wins rings. Swing big.</p>
+              
+                <ul class="dl-targets">
+                  
+                    <li><span class="pos pos-qb">QB</span>
+                      <b>Josh Allen</b><span class="dl-meta">Allen or Nothing &#183; 30 &#183; 9,796</span></li>
+                  
+                    <li><span class="pos pos-wr">WR</span>
+                      <b>Ja&#39;Marr Chase</b><span class="dl-meta">The Goonies &#183; 26 &#183; 9,052</span></li>
+                  
+                </ul>
+              
+            </div>
+          
+            <div class="dl-card dl-buy">
+              <div class="dl-head"><b>aPukalypse Now</b><span>8–4 &#183; 3rd</span></div>
+              <div class="dl-needs">
+                <span class="dl-need">Needs TE &#183; ranks 12</span>
+                <span class="dl-need">Needs QB &#183; ranks 12</span>
+                
+              </div>
+              <p class="dl-note">The last time aPukalypse Now called Emergency Room, it came back with Lamar Jackson. This week its quarterbacks rank TWELFTH and so do its tight ends. Same store, both aisles: Mahomes and Hockenson are on the same roster. Ask about the loyalty discount.</p>
+              
+                <ul class="dl-targets">
+                  
+                    <li><span class="pos pos-qb">QB</span>
+                      <b>Patrick Mahomes</b><span class="dl-meta">Emergency Room &#183; 31 &#183; 6,318</span></li>
+                  
+                    <li><span class="pos pos-te">TE</span>
+                      <b>T.J. Hockenson</b><span class="dl-meta">Emergency Room &#183; 29 &#183; 3,039</span></li>
+                  
+                </ul>
+              
+            </div>
+          
+            <div class="dl-card dl-buy">
+              <div class="dl-head"><b>Buckeye Air Raid</b><span>8–4 &#183; 4th</span></div>
+              <div class="dl-needs">
+                <span class="dl-need">Needs RB &#183; ranks 11</span>
+                
+              </div>
+              <p class="dl-note">Eight and four with the eleventh-best running backs in the league. Buckeye has been winning on receivers and pure vibes all season. Two of the best backs on the block are on a 5–7 team. You know what to do.</p>
+              
+                <ul class="dl-targets">
+                  
+                    <li><span class="pos pos-rb">RB</span>
+                      <b>Kenneth Walker III</b><span class="dl-meta">The Goonies &#183; 26 &#183; 6,934</span></li>
+                  
+                    <li><span class="pos pos-rb">RB</span>
+                      <b>James Cook III</b><span class="dl-meta">The Goonies &#183; 27 &#183; 6,364</span></li>
+                  
+                </ul>
+              
+            </div>
+          
+            <div class="dl-card dl-buy">
+              <div class="dl-head"><b>G.G.G</b><span>7–5 &#183; 5th</span></div>
+              <div class="dl-needs">
+                <span class="dl-need dl-none">No weak spots</span>
+              </div>
+              <p class="dl-note">The best roster in SnS on both axes, worst position sixth, second-most points in the league, and fifth in the table. G.G.G doesn't need a trade. Stand pat, enjoy the view, let everyone else panic.</p>
+              
+            </div>
+          
+            <div class="dl-card dl-buy">
+              <div class="dl-head"><b>LoUdPaXx President</b><span>7–5 &#183; 6th</span></div>
+              <div class="dl-needs">
+                <span class="dl-need">Needs WR &#183; ranks 10</span>
+                <span class="dl-need">Needs RB &#183; ranks 7</span>
+                
+              </div>
+              <p class="dl-note">Remember 5–0? LoUdPaXx remembers. It's 7–5 now, with the tenth-best receivers in the league and the best tight end room, which is a weird way to build. Two 27-year-old receivers are sitting on teams in the bottom five. That's a ballgame.</p>
+              
+                <ul class="dl-targets">
+                  
+                    <li><span class="pos pos-wr">WR</span>
+                      <b>Christian Watson</b><span class="dl-meta">The Goonies &#183; 27 &#183; 5,821</span></li>
+                  
+                    <li><span class="pos pos-wr">WR</span>
+                      <b>Nico Collins</b><span class="dl-meta">Dirty Shorts &#183; 27 &#183; 5,582</span></li>
+                  
+                </ul>
+              
+            </div>
+          
+            <div class="dl-card dl-buy">
+              <div class="dl-head"><b>Bo Knows Football</b><span>6–6 &#183; 7th</span></div>
+              <div class="dl-needs">
+                <span class="dl-need">Needs RB &#183; ranks 10</span>
+                <span class="dl-need">Needs TE &#183; ranks 9</span>
+                
+              </div>
+              <p class="dl-note">Six and six, a game behind sixth. Bo Knows Football. Bo does NOT know running backs, tenth. Bo does not know tight ends either, ninth. Two buys, or one sell. Pick a lane, Bo.</p>
+              
+                <ul class="dl-targets">
+                  
+                    <li><span class="pos pos-rb">RB</span>
+                      <b>James Cook III</b><span class="dl-meta">The Goonies &#183; 27 &#183; 6,364</span></li>
+                  
+                    <li><span class="pos pos-te">TE</span>
+                      <b>Isaiah Likely</b><span class="dl-meta">Extended Warranty &#183; 26 &#183; 5,042</span></li>
+                  
+                </ul>
+              
+            </div>
+          
+        </div>
+      </section>
+    
+
+    <section class="bw-section">
+      <h3 class="bw-h3">The contention cycle</h3>
+      <p class="bw-intro">Present strength on the horizontal — the Week-13 power score, which reads current roster quality rather than results. Dynasty value on the vertical — KeepTradeCut superflex capital across your fourteen keepers. Teams are supposed to travel the dashed loop clockwise over a career: rebuild in the bottom left, climb the left side as young assets appreciate, contend across the top, then slide down the right as the roster ages. The left-hand climb has two teams on it, and they are both in the top four of the table.</p>
+
+      <figure class="team-card bw-figure">
+        
+  
+  <div class="bw-chart bw-chart-wide">
+    <svg viewBox="0 0 760 545" role="img"
+         aria-labelledby="bwt-wide bwd-wide">
+      <title id="bwt-wide">Present strength against dynasty value, all twelve teams</title><desc id="bwd-wide">A scatter of twelve teams. G.G.G sits alone at top right, and The Goonies just inside the top-right quadrant. OutForTheSeason and Gronkamole and Chips are far right and near the bottom, strong now and low on dynasty value. aPukalypse Now and Buckeye Air Raid are in the top-left quadrant, weaker now and high on dynasty value; Buckeye and The Goonies sit inside the central no-man&#39;s-land box. Allen or Nothing, LoUdPaXx President, Dirty Shorts, Bo Knows Football, Extended Warranty and Emergency Room are in the bottom-left quadrant. Every figure also appears in the tables below.</desc>
+
+      <rect x="404.0" y="38" width="326.0"
+            height="207.0" class="bw-q-open"/>
+      <rect x="78" y="38" width="326.0"
+            height="207.0" class="bw-q-opening"/>
+      <rect x="404.0" y="245.0" width="326.0"
+            height="207.0" class="bw-q-closing"/>
+      <rect x="78" y="245.0" width="326.0"
+            height="207.0" class="bw-q-rebuild"/><ellipse cx="404.0" cy="245.0"
+               rx="260.8" ry="165.6" class="bw-cycle"/><rect x="261.0" y="154.2" width="286.0"
+            height="181.6" class="bw-zone"/>
+      
+        <text x="269.0" y="169.2" text-anchor="start" class="bw-zonet">NO MAN&#8217;S LAND</text>
+      
+
+      <rect x="78" y="38" width="652"
+            height="414" class="bw-frame"/>
+      <line x1="404.0" y1="38" x2="404.0" y2="452" class="bw-split"/>
+      <line x1="78" y1="245.0" x2="730" y2="245.0" class="bw-split"/>
+
+      
+        <g class="bw-quad">
+          <text x="414.0" y="53">WINDOW OPEN</text>
+          <text x="394.0" y="53" text-anchor="end">WINDOW OPENING</text>
+          <text x="414.0" y="444">WINDOW CLOSING</text>
+          <text x="394.0" y="444" text-anchor="end">REBUILDING</text>
+        </g>
+      
+
+      <g class="bw-ax">
+        <text x="78" y="472">&#8592; STRUGGLING NOW</text>
+        <text x="730" y="472" text-anchor="end">WINNING NOW &#8594;</text>
+        
+          <text x="404.0" y="492" text-anchor="middle" class="bw-axt">PRESENT &#183; WEEK-13 POWER SCORE</text>
+          <text transform="translate(34,245.0) rotate(-90)" text-anchor="middle" class="bw-axt">FUTURE &#183; KTC KEEPER CAPITAL &#8594;</text>
+        
+      </g>
+
+      
+
+      <g>
+        
+          
+          <circle cx="690.0" cy="63.4" r="7" class="bw-dot bw-d-open"/>
+          <text x="679.0" y="66.4" text-anchor="end"
+                class="bw-plab">G.G.G</text>
+        
+          
+          <circle cx="648.2" cy="327.1" r="7" class="bw-dot bw-d-closing"/>
+          <text x="637.2" y="330.1" text-anchor="end"
+                class="bw-plab">OutForTheSeason</text>
+        
+          
+          <circle cx="630.5" cy="364.1" r="7" class="bw-dot bw-d-closing"/>
+          <text x="630.5" y="384.1" text-anchor="middle"
+                class="bw-plab">Gronkamole and Chips</text>
+        
+          
+          <circle cx="469.2" cy="243.9" r="7" class="bw-dot bw-d-open"/>
+          <text x="458.2" y="246.9" text-anchor="end"
+                class="bw-plab">The Goonies</text>
+        
+          
+          <circle cx="400.0" cy="352.5" r="7" class="bw-dot bw-d-rebuild"/>
+          <text x="411.0" y="363.5" text-anchor="start"
+                class="bw-plab">Allen or Nothing</text>
+        
+          
+          <circle cx="388.6" cy="343.4" r="7" class="bw-dot bw-d-rebuild"/>
+          <text x="388.6" y="319.4" text-anchor="middle"
+                class="bw-plab">LoUdPaXx President</text>
+        
+          
+          <circle cx="370.3" cy="134.6" r="7" class="bw-dot bw-d-opening"/>
+          <text x="381.3" y="137.6" text-anchor="start"
+                class="bw-plab">aPukalypse Now</text>
+        
+          
+          <circle cx="330.2" cy="377.2" r="7" class="bw-dot bw-d-rebuild"/>
+          <text x="319.2" y="380.2" text-anchor="end"
+                class="bw-plab">Dirty Shorts</text>
+        
+          
+          <circle cx="314.8" cy="412.4" r="7" class="bw-dot bw-d-rebuild"/>
+          <text x="325.8" y="415.4" text-anchor="start"
+                class="bw-plab">Bo Knows Football</text>
+        
+          
+          <circle cx="294.2" cy="194.9" r="7" class="bw-dot bw-d-opening"/>
+          <text x="305.2" y="197.9" text-anchor="start"
+                class="bw-plab">Buckeye Air Raid</text>
+        
+          
+          <circle cx="137.5" cy="426.6" r="7" class="bw-dot bw-d-rebuild"/>
+          <text x="148.5" y="429.6" text-anchor="start"
+                class="bw-plab">Extended Warranty</text>
+        
+          
+          <circle cx="118.0" cy="414.2" r="7" class="bw-dot bw-d-rebuild"/>
+          <text x="118.0" y="390.2" text-anchor="middle"
+                class="bw-plab">Emergency Room</text>
+        
+      </g>
+    </svg>
+  </div>
+
+  
+  <div class="bw-chart bw-chart-compact">
+    <svg viewBox="0 0 400 372" role="img"
+         aria-labelledby="bwt-compact bwd-compact">
+      <title id="bwt-compact">Present strength against dynasty value, all twelve teams</title><desc id="bwd-compact">A scatter of twelve teams. G.G.G sits alone at top right, and The Goonies just inside the top-right quadrant. OutForTheSeason and Gronkamole and Chips are far right and near the bottom, strong now and low on dynasty value. aPukalypse Now and Buckeye Air Raid are in the top-left quadrant, weaker now and high on dynasty value; Buckeye and The Goonies sit inside the central no-man&#39;s-land box. Allen or Nothing, LoUdPaXx President, Dirty Shorts, Bo Knows Football, Extended Warranty and Emergency Room are in the bottom-left quadrant. Every figure also appears in the tables below.</desc>
+
+      <rect x="209.0" y="22" width="179.0"
+            height="139.0" class="bw-q-open"/>
+      <rect x="30" y="22" width="179.0"
+            height="139.0" class="bw-q-opening"/>
+      <rect x="209.0" y="161.0" width="179.0"
+            height="139.0" class="bw-q-closing"/>
+      <rect x="30" y="161.0" width="179.0"
+            height="139.0" class="bw-q-rebuild"/><ellipse cx="209.0" cy="161.0"
+               rx="143.2" ry="111.2" class="bw-cycle"/><rect x="130.5" y="100.0" width="157.0"
+            height="121.9" class="bw-zone"/>
+      
+
+      <rect x="30" y="22" width="358"
+            height="278" class="bw-frame"/>
+      <line x1="209.0" y1="22" x2="209.0" y2="300" class="bw-split"/>
+      <line x1="30" y1="161.0" x2="388" y2="161.0" class="bw-split"/>
+
+      
+
+      <g class="bw-ax">
+        <text x="30" y="320">&#8592; STRUGGLING NOW</text>
+        <text x="388" y="320" text-anchor="end">WINNING NOW &#8594;</text>
+        
+          <text x="30" y="14" class="bw-axt">&#8593; FUTURE &#183; KTC CAPITAL</text>
+        
+      </g>
+
+      
+
+      <g>
+        
+          
+          <circle cx="366.0" cy="39.1" r="5" class="bw-dot bw-d-open"/>
+          <text x="357.0" y="42.1" text-anchor="end"
+                class="bw-plab">G.G.G</text>
+        
+          
+          <circle cx="343.1" cy="216.1" r="5" class="bw-dot bw-d-closing"/>
+          <text x="334.1" y="210.1" text-anchor="end"
+                class="bw-plab">OutForTheSeason</text>
+        
+          
+          <circle cx="333.4" cy="241.0" r="5" class="bw-dot bw-d-closing"/>
+          <text x="333.4" y="259.0" text-anchor="middle"
+                class="bw-plab">Gronkamole and Chips</text>
+        
+          
+          <circle cx="244.8" cy="160.3" r="5" class="bw-dot bw-d-open"/>
+          <text x="235.8" y="163.3" text-anchor="end"
+                class="bw-plab">The Goonies</text>
+        
+          
+          <circle cx="206.8" cy="233.2" r="5" class="bw-dot bw-d-rebuild"/>
+          <text x="215.8" y="244.2" text-anchor="start"
+                class="bw-plab">Allen or Nothing</text>
+        
+          
+          <circle cx="200.5" cy="227.1" r="5" class="bw-dot bw-d-rebuild"/>
+          <text x="200.5" y="205.1" text-anchor="middle"
+                class="bw-plab">LoUdPaXx President</text>
+        
+          
+          <circle cx="190.5" cy="86.9" r="5" class="bw-dot bw-d-opening"/>
+          <text x="199.5" y="89.9" text-anchor="start"
+                class="bw-plab">aPukalypse Now</text>
+        
+          
+          <circle cx="168.5" cy="249.8" r="5" class="bw-dot bw-d-rebuild"/>
+          <text x="159.5" y="243.8" text-anchor="end"
+                class="bw-plab">Dirty Shorts</text>
+        
+          
+          <circle cx="160.0" cy="273.4" r="5" class="bw-dot bw-d-rebuild"/>
+          <text x="169.0" y="276.4" text-anchor="start"
+                class="bw-plab">Bo Knows Football</text>
+        
+          
+          <circle cx="148.7" cy="127.3" r="5" class="bw-dot bw-d-opening"/>
+          <text x="157.7" y="130.3" text-anchor="start"
+                class="bw-plab">Buckeye Air Raid</text>
+        
+          
+          <circle cx="62.7" cy="282.9" r="5" class="bw-dot bw-d-rebuild"/>
+          <text x="62.7" y="309.9" text-anchor="middle"
+                class="bw-plab">Extended Warranty</text>
+        
+          
+          <circle cx="52.0" cy="274.6" r="5" class="bw-dot bw-d-rebuild"/>
+          <text x="52.0" y="252.6" text-anchor="middle"
+                class="bw-plab">Emergency Room</text>
+        
+      </g>
+    </svg>
+  </div>
+
+        <figcaption>Both axes are normalised 0–10 across this league only, so 10 is the best team in SnS rather than an absolute. The two correlate at ρ = 0.59: what a roster is worth now and what it will be worth later are only loosely related this week, which is why both side corners are occupied.</figcaption>
+      </figure>
+
+      <div class="bw-quads">
+        
+          <div class="bw-qcard bw-q-open">
+            <h4>Window Open<span>2</span></h4>
+            <ul>
+              
+                <li>G.G.G<span>10.0 / 10.0</span></li>
+              
+                <li>The Goonies<span>6.1 / 5.0</span></li>
+              
+            </ul>
+          </div>
+        
+          <div class="bw-qcard bw-q-closing">
+            <h4>Window Closing<span>2</span></h4>
+            <ul>
+              
+                <li>OutForTheSeason<span>9.3 / 2.7</span></li>
+              
+                <li>Gronkamole and Chips<span>9.0 / 1.7</span></li>
+              
+            </ul>
+          </div>
+        
+          <div class="bw-qcard bw-q-opening">
+            <h4>Window Opening<span>2</span></h4>
+            <ul>
+              
+                <li>aPukalypse Now<span>4.4 / 8.0</span></li>
+              
+                <li>Buckeye Air Raid<span>3.1 / 6.4</span></li>
+              
+            </ul>
+          </div>
+        
+          <div class="bw-qcard bw-q-rebuild">
+            <h4>Rebuilding<span>6</span></h4>
+            <ul>
+              
+                <li>Allen or Nothing<span>4.9 / 2.0</span></li>
+              
+                <li>LoUdPaXx President<span>4.7 / 2.3</span></li>
+              
+                <li>Dirty Shorts<span>3.7 / 1.4</span></li>
+              
+                <li>Bo Knows Football<span>3.4 / 0.4</span></li>
+              
+                <li>Extended Warranty<span>0.3 / 0.0</span></li>
+              
+                <li>Emergency Room<span>0.0 / 0.3</span></li>
+              
+            </ul>
+          </div>
+        
+      </div>
+
+      <p class="bw-note"><b>The top two in the table are the two most all-in teams in the league.</b> <b>Gronkamole and Chips</b> reads <b>−7.2</b> and <b>OutForTheSeason</b> <b>−6.5</b>: strong now, near the bottom on dynasty value, first and second. The only teams meaningfully better later than now are the two in the window-opening corner, <b>aPukalypse Now</b> (+3.6) and <b>Buckeye Air Raid</b> (+3.3), and they are third and fourth.</p>
+      <p class="bw-note"><b>No man's land holds two.</b> The Goonies and Buckeye Air Raid sit in the grey box, with Allen or Nothing and LoUdPaXx President just outside it. Six teams are in the rebuilding corner, half the league, which is why the deadline section above has so many sellers to choose from.</p>
+    </section>
+
+    
+      <section class="bw-section">
+        <h3 class="bw-h3">Risers and fallers</h3>
+        <p class="bw-intro">Every rostered keeper repriced against what it was worth on 11 November &#8212; 168 players, 77 up and 89 down, moving an average of 224 points. This is the layer underneath the vertical axis: the chart moves because these did.</p>
+
+        <div class="bw-movers">
+          <div class="bw-mcol">
+            <h4 class="bw-up">Risers</h4>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Emmett Johnson<b>RB</b><i>Extended Warranty</i></span>
+                <span class="bw-mvbar"><u class="bw-bup" style="width:100.0%"></u></span>
+                <span class="bw-mvnum bw-pos">+1368</span>
+                <span class="bw-mvto">3,284&#8202;&#8594;&#8202;4,652</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Anthony Richardson Sr.<b>QB</b><i>The Goonies</i></span>
+                <span class="bw-mvbar"><u class="bw-bup" style="width:69.4%"></u></span>
+                <span class="bw-mvnum bw-pos">+949</span>
+                <span class="bw-mvto">1,974&#8202;&#8594;&#8202;2,923</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Jonah Coleman<b>RB</b><i>aPukalypse Now</i></span>
+                <span class="bw-mvbar"><u class="bw-bup" style="width:58.8%"></u></span>
+                <span class="bw-mvnum bw-pos">+804</span>
+                <span class="bw-mvto">4,792&#8202;&#8594;&#8202;5,596</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Cam Ward<b>QB</b><i>The Goonies</i></span>
+                <span class="bw-mvbar"><u class="bw-bup" style="width:55.3%"></u></span>
+                <span class="bw-mvnum bw-pos">+757</span>
+                <span class="bw-mvto">3,669&#8202;&#8594;&#8202;4,426</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Joe Burrow<b>QB</b><i>Buckeye Air Raid</i></span>
+                <span class="bw-mvbar"><u class="bw-bup" style="width:51.0%"></u></span>
+                <span class="bw-mvnum bw-pos">+697</span>
+                <span class="bw-mvto">7,491&#8202;&#8594;&#8202;8,188</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Omarion Hampton<b>RB</b><i>Buckeye Air Raid</i></span>
+                <span class="bw-mvbar"><u class="bw-bup" style="width:51.0%"></u></span>
+                <span class="bw-mvnum bw-pos">+697</span>
+                <span class="bw-mvto">4,208&#8202;&#8594;&#8202;4,905</span>
+              </div>
+            
+          </div>
+          <div class="bw-mcol">
+            <h4 class="bw-dn">Fallers</h4>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Puka Nacua<b>WR</b><i>aPukalypse Now</i></span>
+                <span class="bw-mvbar"><u class="bw-bdn" style="width:58.9%"></u></span>
+                <span class="bw-mvnum bw-neg">-806</span>
+                <span class="bw-mvto">7,850&#8202;&#8594;&#8202;7,044</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Jonathan Taylor<b>RB</b><i>Allen or Nothing</i></span>
+                <span class="bw-mvbar"><u class="bw-bdn" style="width:47.4%"></u></span>
+                <span class="bw-mvnum bw-neg">-649</span>
+                <span class="bw-mvto">6,081&#8202;&#8594;&#8202;5,432</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Jalen Coker<b>WR</b><i>Buckeye Air Raid</i></span>
+                <span class="bw-mvbar"><u class="bw-bdn" style="width:41.3%"></u></span>
+                <span class="bw-mvnum bw-neg">-565</span>
+                <span class="bw-mvto">4,372&#8202;&#8594;&#8202;3,807</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Kyren Williams<b>RB</b><i>aPukalypse Now</i></span>
+                <span class="bw-mvbar"><u class="bw-bdn" style="width:40.4%"></u></span>
+                <span class="bw-mvnum bw-neg">-552</span>
+                <span class="bw-mvto">5,229&#8202;&#8594;&#8202;4,677</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Tucker Kraft<b>TE</b><i>Gronkamole and Chips</i></span>
+                <span class="bw-mvbar"><u class="bw-bdn" style="width:37.3%"></u></span>
+                <span class="bw-mvnum bw-neg">-510</span>
+                <span class="bw-mvto">4,739&#8202;&#8594;&#8202;4,229</span>
+              </div>
+            
+              <div class="bw-mvr">
+                <span class="bw-mvname">Derrick Henry<b>RB</b><i>Gronkamole and Chips</i></span>
+                <span class="bw-mvbar"><u class="bw-bdn" style="width:35.9%"></u></span>
+                <span class="bw-mvnum bw-neg">-491</span>
+                <span class="bw-mvto">4,116&#8202;&#8594;&#8202;3,625</span>
+              </div>
+            
+          </div>
+        </div>
+
+        <p class="bw-intro">Summed over the fourteen keepers each team holds today, priced then and priced now:</p>
+        <div class="bw-margins">
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">Extended Warranty</span>
+              <span class="bw-mtrack">
+                <i class="bw-mp"
+                   style="left:50%;width:50.0%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-pos">+2,704</span>
+              <span class="bw-mrec">56,743</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">Dirty Shorts</span>
+              <span class="bw-mtrack">
+                <i class="bw-mp"
+                   style="left:50%;width:12.7%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-pos">+689</span>
+              <span class="bw-mrec">59,249</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">The Goonies</span>
+              <span class="bw-mtrack">
+                <i class="bw-mp"
+                   style="left:50%;width:11.0%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-pos">+593</span>
+              <span class="bw-mrec">66,030</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">OutForTheSeason</span>
+              <span class="bw-mtrack">
+                <i class="bw-mp"
+                   style="left:50%;width:8.5%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-pos">+458</span>
+              <span class="bw-mrec">61,796</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">Emergency Room</span>
+              <span class="bw-mtrack">
+                <i class="bw-mp"
+                   style="left:50%;width:7.2%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-pos">+390</span>
+              <span class="bw-mrec">57,364</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">G.G.G</span>
+              <span class="bw-mtrack">
+                <i class="bw-mp"
+                   style="left:50%;width:3.3%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-pos">+179</span>
+              <span class="bw-mrec">75,194</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">Buckeye Air Raid</span>
+              <span class="bw-mtrack">
+                <i class="bw-mn"
+                   style="right:50%;width:5.1%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-neg">-276</span>
+              <span class="bw-mrec">68,519</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">Allen or Nothing</span>
+              <span class="bw-mtrack">
+                <i class="bw-mn"
+                   style="right:50%;width:5.1%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-neg">-278</span>
+              <span class="bw-mrec">60,506</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">LoUdPaXx President</span>
+              <span class="bw-mtrack">
+                <i class="bw-mn"
+                   style="right:50%;width:8.5%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-neg">-461</span>
+              <span class="bw-mrec">60,960</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">Bo Knows Football</span>
+              <span class="bw-mtrack">
+                <i class="bw-mn"
+                   style="right:50%;width:9.7%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-neg">-525</span>
+              <span class="bw-mrec">57,465</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">aPukalypse Now</span>
+              <span class="bw-mtrack">
+                <i class="bw-mn"
+                   style="right:50%;width:19.6%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-neg">-1,062</span>
+              <span class="bw-mrec">71,580</span>
+            </div>
+          
+            <div class="bw-mrow">
+              <span class="bw-mteam">Gronkamole and Chips</span>
+              <span class="bw-mtrack">
+                <i class="bw-mn"
+                   style="right:50%;width:21.5%"></i>
+                <b class="bw-mzero"></b>
+              </span>
+              <span class="bw-mval bw-neg">-1,164</span>
+              <span class="bw-mrec">59,921</span>
+            </div>
+          
+        </div>
+        <p class="bw-note"><b>Extended Warranty is building.</b> Since 11 November its keepers have gained <b>2,704</b>, the most in SnS, with Emmett Johnson <b>+1,368</b> the biggest single rise in the league. The two biggest losses belong to contenders: Gronkamole and Chips <b>−1,164</b> and aPukalypse Now <b>−1,062</b>, where Puka Nacua shed 806, the biggest single fall. 89 keepers fell and 77 rose, but the risers rose further: the league is up <b>1,247</b>.</p>
+      </section>
+    
+
+    <section class="bw-section">
+      <h3 class="bw-h3">Where the points come from</h3>
+      <p class="bw-intro">The power score is the sum of four positional groups. Each cell is a team's rank at that position through twelve weeks &#8212; darker is better. Read across for a team's shape; read down for who owns a position.</p>
+      <div class="bw-pg">
+        <div class="bw-pgh"><span></span><b>QB</b><b>RB</b><b>WR</b><b>TE</b></div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">G.G.G</span>
+              <i class="bw-s3">6</i>
+              <i class="bw-s1">1</i>
+              <i class="bw-s3">5</i>
+              <i class="bw-s1">2</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">OutForTheSeason</span>
+              <i class="bw-s4">7</i>
+              <i class="bw-s1">2</i>
+              <i class="bw-s4">7</i>
+              <i class="bw-s2">4</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">Gronkamole and Chips</span>
+              <i class="bw-s2">3</i>
+              <i class="bw-s2">3</i>
+              <i class="bw-s3">6</i>
+              <i class="bw-s4">8</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">The Goonies</span>
+              <i class="bw-s5">10</i>
+              <i class="bw-s2">4</i>
+              <i class="bw-s1">1</i>
+              <i class="bw-s5">11</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">Allen or Nothing</span>
+              <i class="bw-s1">1</i>
+              <i class="bw-s4">8</i>
+              <i class="bw-s4">8</i>
+              <i class="bw-s5">10</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">LoUdPaXx President</span>
+              <i class="bw-s1">2</i>
+              <i class="bw-s4">7</i>
+              <i class="bw-s5">10</i>
+              <i class="bw-s1">1</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">aPukalypse Now</span>
+              <i class="bw-s5">12</i>
+              <i class="bw-s3">6</i>
+              <i class="bw-s1">2</i>
+              <i class="bw-s5">12</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">Dirty Shorts</span>
+              <i class="bw-s5">11</i>
+              <i class="bw-s3">5</i>
+              <i class="bw-s5">9</i>
+              <i class="bw-s3">5</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">Bo Knows Football</span>
+              <i class="bw-s2">4</i>
+              <i class="bw-s5">10</i>
+              <i class="bw-s2">3</i>
+              <i class="bw-s5">9</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">Buckeye Air Raid</span>
+              <i class="bw-s3">5</i>
+              <i class="bw-s5">11</i>
+              <i class="bw-s2">4</i>
+              <i class="bw-s3">6</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">Extended Warranty</span>
+              <i class="bw-s4">8</i>
+              <i class="bw-s5">12</i>
+              <i class="bw-s5">11</i>
+              <i class="bw-s2">3</i>
+          </div>
+        
+          <div class="bw-pgr">
+            <span class="bw-pgt">Emergency Room</span>
+              <i class="bw-s5">9</i>
+              <i class="bw-s5">9</i>
+              <i class="bw-s5">12</i>
+              <i class="bw-s4">7</i>
+          </div>
+        
+      </div>
+      <p class="bw-note"><b>G.G.G is the only roster without a weak spot.</b> Its worst room ranks sixth, at quarterback, and it owns <b>RB1</b> and <b>TE2</b>. OutForTheSeason (<b>RB2</b>) and Gronkamole and Chips (<b>QB3</b>, <b>RB3</b>) round out the top three on present strength.</p>
+      <p class="bw-note"><b>aPukalypse Now ranks last at two positions and is 8–4.</b> <b>QB12</b> and <b>TE12</b>, held up by <b>WR2</b>. Allen or Nothing has the best quarterbacks in SnS, <b>QB1</b>, and is 4–8.</p>
+    </section>
+
+    
+      <section class="bw-section">
+        <h3 class="bw-h3">The actual standings</h3>
+        <p class="bw-intro">Straight from Yahoo: wins first, ties broken on points for. The last column is how far each team sits from its power ranking &#8212; positive means the record flatters the roster, negative means it does not.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th class="rk">#</th><th>Team</th><th class="num">W&#8211;L</th>
+                <th class="num col-min">PF</th><th class="num col-min">PA</th>
+                <th class="num col-min">Streak</th><th class="num">Power</th><th class="num">Gap</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td class="rk">1</td>
+                  <td class="player-name">Gronkamole and Chips</td>
+                  <td class="num">9&#8211;3</td>
+                  <td class="num col-min">1577.32</td>
+                  <td class="num col-min">1395.94</td>
+                  <td class="num col-min">1W</td>
+                  <td class="num">3</td>
+                  <td class="num"><span class="bw-mv bw-up">&#9650; 2</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">2</td>
+                  <td class="player-name">OutForTheSeason</td>
+                  <td class="num">8&#8211;4</td>
+                  <td class="num col-min">1747.54</td>
+                  <td class="num col-min">1352.04</td>
+                  <td class="num col-min">6W</td>
+                  <td class="num">2</td>
+                  <td class="num"><span class="bw-mv bw-fl">&#8212;</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">3</td>
+                  <td class="player-name">aPukalypse Now</td>
+                  <td class="num">8&#8211;4</td>
+                  <td class="num col-min">1523.66</td>
+                  <td class="num col-min">1484.12</td>
+                  <td class="num col-min">1L</td>
+                  <td class="num">7</td>
+                  <td class="num"><span class="bw-mv bw-up">&#9650; 4</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">4</td>
+                  <td class="player-name">Buckeye Air Raid</td>
+                  <td class="num">8&#8211;4</td>
+                  <td class="num col-min">1334.12</td>
+                  <td class="num col-min">1189.62</td>
+                  <td class="num col-min">1W</td>
+                  <td class="num">10</td>
+                  <td class="num"><span class="bw-mv bw-up">&#9650; 6</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">5</td>
+                  <td class="player-name">G.G.G</td>
+                  <td class="num">7&#8211;5</td>
+                  <td class="num col-min">1621.00</td>
+                  <td class="num col-min">1348.82</td>
+                  <td class="num col-min">2W</td>
+                  <td class="num">1</td>
+                  <td class="num"><span class="bw-mv bw-dn">&#9660; 4</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">6</td>
+                  <td class="player-name">LoUdPaXx President</td>
+                  <td class="num">7&#8211;5</td>
+                  <td class="num col-min">1542.84</td>
+                  <td class="num col-min">1446.16</td>
+                  <td class="num col-min">2W</td>
+                  <td class="num">6</td>
+                  <td class="num"><span class="bw-mv bw-fl">&#8212;</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">7</td>
+                  <td class="player-name">Bo Knows Football</td>
+                  <td class="num">6&#8211;6</td>
+                  <td class="num col-min">1285.50</td>
+                  <td class="num col-min">1432.82</td>
+                  <td class="num col-min">2L</td>
+                  <td class="num">9</td>
+                  <td class="num"><span class="bw-mv bw-up">&#9650; 2</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">8</td>
+                  <td class="player-name">Dirty Shorts</td>
+                  <td class="num">6&#8211;6</td>
+                  <td class="num col-min">1209.58</td>
+                  <td class="num col-min">1499.64</td>
+                  <td class="num col-min">1L</td>
+                  <td class="num">8</td>
+                  <td class="num"><span class="bw-mv bw-fl">&#8212;</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">9</td>
+                  <td class="player-name">The Goonies</td>
+                  <td class="num">5&#8211;7</td>
+                  <td class="num col-min">1440.78</td>
+                  <td class="num col-min">1568.86</td>
+                  <td class="num col-min">1W</td>
+                  <td class="num">4</td>
+                  <td class="num"><span class="bw-mv bw-dn">&#9660; 5</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">10</td>
+                  <td class="player-name">Allen or Nothing</td>
+                  <td class="num">4&#8211;8</td>
+                  <td class="num col-min">1424.90</td>
+                  <td class="num col-min">1474.34</td>
+                  <td class="num col-min">1L</td>
+                  <td class="num">5</td>
+                  <td class="num"><span class="bw-mv bw-dn">&#9660; 5</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">11</td>
+                  <td class="player-name">Extended Warranty</td>
+                  <td class="num">4&#8211;8</td>
+                  <td class="num col-min">1244.70</td>
+                  <td class="num col-min">1478.96</td>
+                  <td class="num col-min">2L</td>
+                  <td class="num">11</td>
+                  <td class="num"><span class="bw-mv bw-fl">&#8212;</span></td>
+                </tr>
+              
+                <tr>
+                  <td class="rk">12</td>
+                  <td class="player-name">Emergency Room</td>
+                  <td class="num">0&#8211;12</td>
+                  <td class="num col-min">1145.82</td>
+                  <td class="num col-min">1426.44</td>
+                  <td class="num col-min">12L</td>
+                  <td class="num">12</td>
+                  <td class="num"><span class="bw-mv bw-fl">&#8212;</span></td>
+                </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        <p class="bw-note"><b>The best roster in SnS is fifth.</b> G.G.G tops both axes and sits four places below its roster at 7–5, on the second-most points in the league. Buckeye Air Raid is fourth in the table with the tenth-strongest roster, six places above it, and The Goonies and Allen or Nothing are both five places below theirs. Gronkamole and Chips leads at 9–3.</p>
+      </section>
+    
+
+    <section class="bw-section">
+      <h3 class="bw-h3">Power ranking after 12 weeks</h3>
+      <p class="bw-intro">The same twelve teams sorted by current roster value instead of by record &#8212; this is the horizontal axis of the chart above, not a league table. Differential is points for minus points against.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="rk">#</th><th>Team</th><th class="num">Power</th><th class="num">W&#8211;L</th>
+              <th class="num col-min">PF</th><th class="num col-min">PA</th>
+              <th class="num">Diff</th><th class="num col-min">Streak</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td class="rk">1</td>
+                <td class="player-name"><span class="bw-chip bw-c-open"></span>G.G.G</td>
+                <td class="num ktc">100.0</td>
+                <td class="num">7&#8211;5</td>
+                <td class="num col-min">1621.00</td>
+                <td class="num col-min">1348.82</td>
+                <td class="num bw-pos">
+                  <span class="bw-full">+272.18</span><span class="bw-brief">+272</span>
+                </td>
+                <td class="num col-min">2W</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">2</td>
+                <td class="player-name"><span class="bw-chip bw-c-closing"></span>OutForTheSeason</td>
+                <td class="num ktc">95.2</td>
+                <td class="num">8&#8211;4</td>
+                <td class="num col-min">1747.54</td>
+                <td class="num col-min">1352.04</td>
+                <td class="num bw-pos">
+                  <span class="bw-full">+395.50</span><span class="bw-brief">+396</span>
+                </td>
+                <td class="num col-min">6W</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">3</td>
+                <td class="player-name"><span class="bw-chip bw-c-closing"></span>Gronkamole and Chips</td>
+                <td class="num ktc">93.2</td>
+                <td class="num">9&#8211;3</td>
+                <td class="num col-min">1577.32</td>
+                <td class="num col-min">1395.94</td>
+                <td class="num bw-pos">
+                  <span class="bw-full">+181.38</span><span class="bw-brief">+181</span>
+                </td>
+                <td class="num col-min">1W</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">4</td>
+                <td class="player-name"><span class="bw-chip bw-c-open"></span>The Goonies</td>
+                <td class="num ktc">74.7</td>
+                <td class="num">5&#8211;7</td>
+                <td class="num col-min">1440.78</td>
+                <td class="num col-min">1568.86</td>
+                <td class="num bw-neg">
+                  <span class="bw-full">-128.08</span><span class="bw-brief">-128</span>
+                </td>
+                <td class="num col-min">1W</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">5</td>
+                <td class="player-name"><span class="bw-chip bw-c-rebuild"></span>Allen or Nothing</td>
+                <td class="num ktc">66.8</td>
+                <td class="num">4&#8211;8</td>
+                <td class="num col-min">1424.90</td>
+                <td class="num col-min">1474.34</td>
+                <td class="num bw-neg">
+                  <span class="bw-full">-49.44</span><span class="bw-brief">-49</span>
+                </td>
+                <td class="num col-min">1L</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">6</td>
+                <td class="player-name"><span class="bw-chip bw-c-rebuild"></span>LoUdPaXx President</td>
+                <td class="num ktc">65.5</td>
+                <td class="num">7&#8211;5</td>
+                <td class="num col-min">1542.84</td>
+                <td class="num col-min">1446.16</td>
+                <td class="num bw-pos">
+                  <span class="bw-full">+96.68</span><span class="bw-brief">+97</span>
+                </td>
+                <td class="num col-min">2W</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">7</td>
+                <td class="player-name"><span class="bw-chip bw-c-opening"></span>aPukalypse Now</td>
+                <td class="num ktc">63.4</td>
+                <td class="num">8&#8211;4</td>
+                <td class="num col-min">1523.66</td>
+                <td class="num col-min">1484.12</td>
+                <td class="num bw-pos">
+                  <span class="bw-full">+39.54</span><span class="bw-brief">+40</span>
+                </td>
+                <td class="num col-min">1L</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">8</td>
+                <td class="player-name"><span class="bw-chip bw-c-rebuild"></span>Dirty Shorts</td>
+                <td class="num ktc">58.8</td>
+                <td class="num">6&#8211;6</td>
+                <td class="num col-min">1209.58</td>
+                <td class="num col-min">1499.64</td>
+                <td class="num bw-neg">
+                  <span class="bw-full">-290.06</span><span class="bw-brief">-290</span>
+                </td>
+                <td class="num col-min">1L</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">9</td>
+                <td class="player-name"><span class="bw-chip bw-c-rebuild"></span>Bo Knows Football</td>
+                <td class="num ktc">57.0</td>
+                <td class="num">6&#8211;6</td>
+                <td class="num col-min">1285.50</td>
+                <td class="num col-min">1432.82</td>
+                <td class="num bw-neg">
+                  <span class="bw-full">-147.32</span><span class="bw-brief">-147</span>
+                </td>
+                <td class="num col-min">2L</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">10</td>
+                <td class="player-name"><span class="bw-chip bw-c-opening"></span>Buckeye Air Raid</td>
+                <td class="num ktc">54.7</td>
+                <td class="num">8&#8211;4</td>
+                <td class="num col-min">1334.12</td>
+                <td class="num col-min">1189.62</td>
+                <td class="num bw-pos">
+                  <span class="bw-full">+144.50</span><span class="bw-brief">+144</span>
+                </td>
+                <td class="num col-min">1W</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">11</td>
+                <td class="player-name"><span class="bw-chip bw-c-rebuild"></span>Extended Warranty</td>
+                <td class="num ktc">36.7</td>
+                <td class="num">4&#8211;8</td>
+                <td class="num col-min">1244.70</td>
+                <td class="num col-min">1478.96</td>
+                <td class="num bw-neg">
+                  <span class="bw-full">-234.26</span><span class="bw-brief">-234</span>
+                </td>
+                <td class="num col-min">2L</td>
+              </tr>
+            
+              <tr>
+                <td class="rk">12</td>
+                <td class="player-name"><span class="bw-chip bw-c-rebuild"></span>Emergency Room</td>
+                <td class="num ktc">34.5</td>
+                <td class="num">0&#8211;12</td>
+                <td class="num col-min">1145.82</td>
+                <td class="num col-min">1426.44</td>
+                <td class="num bw-neg">
+                  <span class="bw-full">-280.62</span><span class="bw-brief">-281</span>
+                </td>
+                <td class="num col-min">12L</td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bw-section">
+      <h3 class="bw-h3">Who is actually good</h3>
+      <p class="bw-intro">Point differential, best to worst, with each team's record beside it. Six teams are in the black; the other six are collectively the same amount in the red.</p>
+      <div class="bw-margins">
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">OutForTheSeason</span>
+            <span class="bw-mtrack">
+              <i class="bw-mp"
+                 style="left:50%;width:50.0%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-pos">+395.5</span>
+            <span class="bw-mrec">8&#8211;4</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">G.G.G</span>
+            <span class="bw-mtrack">
+              <i class="bw-mp"
+                 style="left:50%;width:34.4%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-pos">+272.2</span>
+            <span class="bw-mrec">7&#8211;5</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">Gronkamole and Chips</span>
+            <span class="bw-mtrack">
+              <i class="bw-mp"
+                 style="left:50%;width:22.9%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-pos">+181.4</span>
+            <span class="bw-mrec">9&#8211;3</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">Buckeye Air Raid</span>
+            <span class="bw-mtrack">
+              <i class="bw-mp"
+                 style="left:50%;width:18.3%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-pos">+144.5</span>
+            <span class="bw-mrec">8&#8211;4</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">LoUdPaXx President</span>
+            <span class="bw-mtrack">
+              <i class="bw-mp"
+                 style="left:50%;width:12.2%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-pos">+96.7</span>
+            <span class="bw-mrec">7&#8211;5</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">aPukalypse Now</span>
+            <span class="bw-mtrack">
+              <i class="bw-mp"
+                 style="left:50%;width:5.0%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-pos">+39.5</span>
+            <span class="bw-mrec">8&#8211;4</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">Allen or Nothing</span>
+            <span class="bw-mtrack">
+              <i class="bw-mn"
+                 style="right:50%;width:6.3%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-neg">-49.4</span>
+            <span class="bw-mrec">4&#8211;8</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">The Goonies</span>
+            <span class="bw-mtrack">
+              <i class="bw-mn"
+                 style="right:50%;width:16.2%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-neg">-128.1</span>
+            <span class="bw-mrec">5&#8211;7</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">Bo Knows Football</span>
+            <span class="bw-mtrack">
+              <i class="bw-mn"
+                 style="right:50%;width:18.6%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-neg">-147.3</span>
+            <span class="bw-mrec">6&#8211;6</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">Extended Warranty</span>
+            <span class="bw-mtrack">
+              <i class="bw-mn"
+                 style="right:50%;width:29.6%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-neg">-234.3</span>
+            <span class="bw-mrec">4&#8211;8</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">Emergency Room</span>
+            <span class="bw-mtrack">
+              <i class="bw-mn"
+                 style="right:50%;width:35.5%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-neg">-280.6</span>
+            <span class="bw-mrec">0&#8211;12</span>
+          </div>
+        
+          <div class="bw-mrow">
+            <span class="bw-mteam">Dirty Shorts</span>
+            <span class="bw-mtrack">
+              <i class="bw-mn"
+                 style="right:50%;width:36.7%"></i>
+              <b class="bw-mzero"></b>
+            </span>
+            <span class="bw-mval bw-neg">-290.1</span>
+            <span class="bw-mrec">6&#8211;6</span>
+          </div>
+        
+      </div>
+      <p class="bw-note"><b>The Goonies have faced the most points in the league for a third straight edition</b>, 1,568.86 against. OutForTheSeason went 3–0 over the last three weeks on 480.32 points, more than anyone, and has the most points in SnS (1,747.54). Emergency Room went 0–3 and is 0–12.</p>
+    </section>
+
+    <section class="bw-section">
+      <h3 class="bw-h3">How the preview is holding up</h3>
+      <p class="bw-intro">The season preview projected a finish order twelve weeks ago. Against the actual standings it is off by an average of 3.3 places, and one team sits exactly where it put them.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Team</th><th class="num">Projected</th><th class="num">Standing</th><th class="num">W&#8211;L</th><th class="num">Move</th></tr></thead>
+          <tbody>
+            
+              <tr>
+                <td class="player-name">Buckeye Air Raid</td>
+                <td class="num">1</td>
+                <td class="num">4</td>
+                <td class="num">8&#8211;4</td>
+                <td class="num"><span class="bw-mv bw-dn">&#9660; 3</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">G.G.G</td>
+                <td class="num">2</td>
+                <td class="num">5</td>
+                <td class="num">7&#8211;5</td>
+                <td class="num"><span class="bw-mv bw-dn">&#9660; 3</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">aPukalypse Now</td>
+                <td class="num">3</td>
+                <td class="num">3</td>
+                <td class="num">8&#8211;4</td>
+                <td class="num"><span class="bw-mv bw-fl">&#8212;</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">Emergency Room</td>
+                <td class="num">4</td>
+                <td class="num">12</td>
+                <td class="num">0&#8211;12</td>
+                <td class="num"><span class="bw-mv bw-dn">&#9660; 8</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">Gronkamole and Chips</td>
+                <td class="num">5</td>
+                <td class="num">1</td>
+                <td class="num">9&#8211;3</td>
+                <td class="num"><span class="bw-mv bw-up">&#9650; 4</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">The Goonies</td>
+                <td class="num">6</td>
+                <td class="num">9</td>
+                <td class="num">5&#8211;7</td>
+                <td class="num"><span class="bw-mv bw-dn">&#9660; 3</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">Dirty Shorts</td>
+                <td class="num">7</td>
+                <td class="num">8</td>
+                <td class="num">6&#8211;6</td>
+                <td class="num"><span class="bw-mv bw-dn">&#9660; 1</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">Allen or Nothing</td>
+                <td class="num">8</td>
+                <td class="num">10</td>
+                <td class="num">4&#8211;8</td>
+                <td class="num"><span class="bw-mv bw-dn">&#9660; 2</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">LoUdPaXx President</td>
+                <td class="num">9</td>
+                <td class="num">6</td>
+                <td class="num">7&#8211;5</td>
+                <td class="num"><span class="bw-mv bw-up">&#9650; 3</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">OutForTheSeason</td>
+                <td class="num">10</td>
+                <td class="num">2</td>
+                <td class="num">8&#8211;4</td>
+                <td class="num"><span class="bw-mv bw-up">&#9650; 8</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">Bo Knows Football</td>
+                <td class="num">11</td>
+                <td class="num">7</td>
+                <td class="num">6&#8211;6</td>
+                <td class="num"><span class="bw-mv bw-up">&#9650; 4</span></td>
+              </tr>
+            
+              <tr>
+                <td class="player-name">Extended Warranty</td>
+                <td class="num">12</td>
+                <td class="num">11</td>
+                <td class="num">4&#8211;8</td>
+                <td class="num"><span class="bw-mv bw-up">&#9650; 1</span></td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+      <p class="bw-note"><b>OutForTheSeason has made the preview look silly.</b> Projected tenth, it is second. Emergency Room, projected fourth as The Jackson 10, is last; Dirty Shorts, projected seventh, is eighth. The only exact call is still aPukalypse Now, projected third and third. Across twelve teams the projection is out by an average of 3.33 places, up from 3.17.</p>
+    </section>
+
+    <p class="bw-colophon"><b>Written 2026-12-01.</b> Every KTC value and age on this page comes from KTC&#39;s player pool as of 1 December 2026. Standings come from the Yahoo league itself — wins first, ties broken on points for — and are stored with this edition so the table cannot drift from the paragraph discussing it. Keeper capital is the top fourteen by value on each roster; risers and fallers compare those same fourteen priced on 11 November, when the last update went out, against today. Sellers are the bottom five in the table; their listed players are those aged 26 or over, by KTC value. Buyers&#39; needs are the rooms ranked seventh or worse in the league app&#39;s current-value view after Week 12; that capture showed each team&#39;s bars but not its power score, so present strength is measured from bar length and shown as an index, the top team = 100. Present strength is read one week at a time and is not compared across editions. League-wide points for and against reconcile to the cent. The numbers are arithmetic. The shouting is not.</p>
+  </article>
+  
+  
+    <div class="wu-pager">
+      
+        <a class="wu-older" href="2026-week-10.html">
+          <small>&#8592; Older &#183; Week 10 2026</small>
+          The best roster in SnS is sixth.
+        </a>
+      
+      
+    </div>
+  
+
+
+    </main>
+
+    
+  </body>
+</html>

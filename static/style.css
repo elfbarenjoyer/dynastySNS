@@ -2705,3 +2705,93 @@ details[open] > summary .hs-chevron {
 @media (max-width: 640px) {
   .td-sides { grid-template-columns: 1fr; }
 }
+
+/* --------------------------------------------------------------- deadline */
+
+/* The trade-deadline section of a biweekly: sellers' veterans, then each
+   buyer's weak rooms and the sellers who could fill them. */
+.dl-h4 {
+  font-family: var(--cond);
+  text-transform: uppercase;
+  font-size: 18px;
+  margin: 26px 0 0;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.dl-h4 span {
+  font-family: var(--body);
+  text-transform: none;
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--dim);
+}
+.dl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+.dl-card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--ink);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.dl-sell { border-top-color: var(--down); }
+.dl-buy { border-top-color: var(--up); }
+.dl-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  padding: 10px 14px 4px;
+}
+.dl-head b {
+  font-family: var(--cond);
+  text-transform: uppercase;
+  font-size: 17px;
+}
+.dl-head span {
+  font-family: var(--num);
+  font-size: 12px;
+  color: var(--dim);
+  white-space: nowrap;
+}
+.dl-note {
+  margin: 0;
+  padding: 4px 14px 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.dl-card table { width: 100%; border-top: 1px solid var(--hair); }
+.dl-age { color: var(--dim); }
+.dl-needs { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 14px 2px; }
+.dl-need {
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 7px;
+  color: var(--down);
+  border: 1px solid currentColor;
+}
+.dl-need.dl-none { color: var(--up); }
+.dl-targets {
+  list-style: none;
+  margin: auto 0 0;
+  padding: 8px 14px 12px;
+  border-top: 1px solid var(--hair);
+  display: grid;
+  gap: 6px;
+}
+.dl-targets li { display: flex; align-items: center; gap: 8px; font-size: 14px; flex-wrap: wrap; }
+.dl-targets .dl-meta { font-family: var(--num); font-size: 12px; color: var(--dim); }
+
+@media (max-width: 640px) {
+  .dl-grid { grid-template-columns: 1fr; }
+}
