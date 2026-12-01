@@ -2769,6 +2769,8 @@ details[open] > summary .hs-chevron {
 }
 .dl-card table { width: 100%; border-top: 1px solid var(--hair); }
 .dl-age { color: var(--dim); }
+.dl-card thead th { padding-top: 6px; padding-bottom: 4px; }
+.dl-ppg { font-weight: 700; }
 .dl-needs { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 14px 2px; }
 .dl-need {
   font-family: var(--cond);
