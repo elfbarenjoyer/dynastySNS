@@ -2812,3 +2812,412 @@ details[open] > summary .hs-chevron {
   .dl-card td:last-child { padding-right: 14px; }
   .dl-card td.player-name { white-space: normal; line-height: 1.25; }
 }
+
+/* --------------------------------------------------------- deadline frenzy */
+
+/* Deadline Frenzy: the one page allowed to shout. A deadline-day broadcast
+   package -- black hero, scrolling wire, live clock -- over the same hairline
+   cards as the rest of the site. Team colour is still meaning, not decoration:
+   it marks whose player a card is, as its stripe, photo wash and weekly bars.
+   Seller urgency gets its own four-step scale, --odds, from eliminated (red)
+   to holding a playoff seat (slate). */
+.fz-odds-4 { --odds: #c81e1e; }
+.fz-odds-3 { --odds: #d9480f; }
+.fz-odds-2 { --odds: #a16207; }
+.fz-odds-1 { --odds: #475569; }
+
+.fz-hero {
+  background: var(--ink);
+  color: #fff;
+  border-bottom: 4px solid var(--accent);
+}
+.fz-wire {
+  display: flex;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--cond);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 14px;
+  overflow: hidden;
+}
+.fz-wire-tag {
+  flex: none;
+  background: #fff;
+  color: var(--accent);
+  padding: 6px 12px;
+  letter-spacing: 0.14em;
+}
+.fz-wire-window { flex: 1; min-width: 0; overflow: hidden; display: flex; align-items: center; }
+.fz-wire-track { display: inline-flex; white-space: nowrap; animation: fz-scroll 70s linear infinite; }
+.fz-wire-track span::after { content: "\25C6"; margin: 0 18px; font-size: 9px; opacity: 0.6; vertical-align: 2px; }
+@keyframes fz-scroll { to { transform: translateX(-50%); } }
+
+.fz-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: end;
+  padding: 22px var(--pad) 20px;
+}
+.fz-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 0 0 10px;
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  color: #c9d0db;
+}
+.fz-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--accent);
+  color: #fff;
+  padding: 2px 8px;
+}
+.fz-live::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #fff;
+  animation: fz-pulse 1.2s ease-in-out infinite;
+}
+@keyframes fz-pulse { 50% { opacity: 0.2; } }
+.fz-title {
+  margin: 0 0 12px;
+  font-family: var(--cond);
+  text-transform: uppercase;
+  font-size: clamp(32px, 6vw, 56px);
+  line-height: 0.95;
+}
+.fz-standfirst { margin: 0; max-width: 62ch; font-size: 16px; line-height: 1.5; color: #dfe4ec; }
+
+.fz-clock {
+  min-width: 270px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+}
+.fz-clock-label {
+  margin: 0 0 8px;
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 12px;
+  color: #ffd166;
+}
+.fz-clock-digits { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.fz-clock-digits div {
+  padding: 7px 4px 5px;
+  text-align: center;
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.fz-clock-digits b {
+  display: block;
+  font-family: var(--num);
+  font-size: 30px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.fz-clock-digits span {
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 10px;
+  color: #9aa4b5;
+}
+.fz-clock-note { margin: 8px 0 0; font-size: 11px; color: #9aa4b5; }
+.fz-clock.is-over .fz-clock-digits b { color: #ff6b6b; }
+
+.fz-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+.fz-facts div { padding: 10px var(--pad) 12px; border-right: 1px solid rgba(255, 255, 255, 0.14); }
+.fz-facts div:last-child { border-right: 0; }
+.fz-facts dt {
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 11px;
+  color: #9aa4b5;
+}
+.fz-facts dd { margin: 3px 0 0; font-family: var(--cond); font-size: 28px; line-height: 1; }
+.fz-facts small { display: block; margin-top: 4px; font-family: var(--body); font-size: 12px; line-height: 1.3; color: #c9d0db; }
+
+.fz-section { margin-top: 28px; }
+.fz-h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--ink);
+  font-family: var(--cond);
+  text-transform: uppercase;
+  font-size: 24px;
+}
+.fz-h3 span { font-family: var(--body); text-transform: none; font-weight: 400; font-size: 13px; color: var(--dim); }
+
+/* Sellers, and the contenders' war chests below, share one small card. */
+.fz-sellers { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.fz-seller,
+.fz-chest {
+  min-width: 0;
+  padding: 10px 12px 12px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-top: 4px solid var(--odds, var(--up));
+}
+.fz-seller-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.fz-seller-head b { font-family: var(--cond); text-transform: uppercase; font-size: 16px; line-height: 1.1; }
+.fz-seller-head span { font-family: var(--num); font-size: 11px; color: var(--dim); white-space: nowrap; }
+.fz-status { margin: 6px 0 2px; font-family: var(--cond); text-transform: uppercase; font-size: 15px; color: var(--odds); }
+.fz-seller-note { margin: 0; font-size: 13px; line-height: 1.4; color: var(--ink-2); }
+.fz-seller-count { margin: 8px 0 0; font-size: 12px; color: var(--dim); }
+.fz-seller-count b { font-family: var(--num); font-size: 15px; color: var(--ink); }
+
+.fz-tier { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 24px 0 10px; }
+.fz-tier h4 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+  font-family: var(--cond);
+  text-transform: uppercase;
+  font-size: 21px;
+}
+.fz-tier h4 span { padding: 2px 8px; background: var(--ink); color: #fff; font-size: 13px; letter-spacing: 0.1em; }
+.fz-tier p { margin: 0; font-size: 13px; color: var(--dim); }
+
+.fz-board { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+.fz-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-top: 5px solid var(--team);
+}
+.fz-card-top { display: flex; align-items: center; gap: 12px; padding: 12px 14px 0; }
+/* Sleeper's headshots sit on white; multiplied over a pale wash of the team
+   colour, the white becomes the wash and the photo reads as a cutout. */
+.fz-photo {
+  position: relative;
+  flex: none;
+  width: 128px;
+  aspect-ratio: 350 / 254;
+  overflow: hidden;
+  background: #f1f2f5;
+  background: linear-gradient(165deg, color-mix(in srgb, var(--team) 24%, #fff), #fff 80%);
+  border-bottom: 3px solid var(--team);
+}
+.fz-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
+.fz-initials {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--cond);
+  font-size: 34px;
+  color: var(--team);
+  opacity: 0.45;
+}
+.fz-rank {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 32px;
+  padding: 4px 7px 3px;
+  background: var(--ink);
+  color: #fff;
+  font-family: var(--cond);
+  font-size: 22px;
+  line-height: 1;
+  text-align: center;
+}
+.fz-id { min-width: 0; }
+.fz-flags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 5px; }
+.fz-heat { display: inline-flex; gap: 1px; }
+.fz-heat svg { fill: var(--rule); }
+.fz-heat svg.on { fill: #ea580c; }
+.fz-avail {
+  padding: 2px 6px;
+  background: var(--odds);
+  color: #fff;
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.fz-name { margin: 0; font-family: var(--cond); text-transform: uppercase; font-size: 24px; line-height: 1; }
+.fz-meta { display: flex; align-items: center; gap: 6px; margin: 5px 0 0; font-family: var(--num); font-size: 12px; color: var(--dim); }
+.fz-owner { margin: 3px 0 0; font-size: 12px; color: var(--dim); }
+.fz-owner b { color: var(--ink); }
+
+.fz-headline {
+  margin: 12px 14px 0;
+  padding-left: 9px;
+  border-left: 4px solid var(--team);
+  font-family: var(--cond);
+  text-transform: uppercase;
+  font-size: 19px;
+  line-height: 1.1;
+}
+.fz-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 12px 14px 0; border: 1px solid var(--hair); }
+.fz-stats div { padding: 6px 8px; border-right: 1px solid var(--hair); }
+.fz-stats div:last-child { border-right: 0; }
+.fz-stats dt { font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.1em; font-size: 10px; color: var(--dim); }
+.fz-stats dd { margin: 2px 0 0; font-family: var(--num); font-weight: 700; font-size: 16px; font-variant-numeric: tabular-nums; }
+
+.fz-spark { display: flex; align-items: flex-end; gap: 3px; height: 48px; margin: 12px 14px 0; border-bottom: 1px solid var(--rule); }
+.fz-bar { flex: 1; background: var(--team); }
+.fz-bar-zero { background: var(--hair); }
+.fz-spark-axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 3px 14px 0;
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  color: var(--faint);
+}
+
+.fz-take { margin: 12px 14px 0; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+.fz-word { margin: 10px 14px 0; padding: 8px 10px; background: var(--wash); font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+.fz-word b,
+.fz-risk b {
+  margin-right: 4px;
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 11px;
+}
+.fz-word b { color: var(--accent); }
+.fz-word a { margin-left: 6px; font-size: 12px; white-space: nowrap; }
+
+.fz-return { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 14px 0; }
+.fz-return div { padding: 7px 9px; border: 1px solid var(--rule); min-width: 0; }
+.fz-return span { display: block; font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.1em; font-size: 10px; color: var(--dim); }
+.fz-return b { display: block; margin-top: 2px; font-family: var(--cond); text-transform: uppercase; font-size: 17px; line-height: 1.1; }
+.fz-return small { font-family: var(--num); font-size: 11px; color: var(--dim); }
+.fz-return .fz-deal { background: var(--ink); border-color: var(--ink); color: #fff; }
+.fz-return .fz-deal span,
+.fz-return .fz-deal small { color: #b8c0cc; }
+
+.fz-fits { margin: 12px 14px 0; }
+.fz-fits-h { margin: 0 0 5px; font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.1em; font-size: 11px; color: var(--dim); }
+.fz-fits ul { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.fz-fits li { display: grid; gap: 1px; padding: 2px 0 2px 9px; border-left: 3px solid var(--rule); }
+.fz-fits li.is-best { border-left-color: var(--up); }
+.fz-fit-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 8px; }
+.fz-fit-row b { font-size: 14px; }
+.fz-fits li.is-best .fz-fit-row b::after {
+  content: "Best fit";
+  margin-left: 6px;
+  padding: 1px 5px;
+  background: var(--up);
+  color: #fff;
+  font-family: var(--cond);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 10px;
+  vertical-align: 1px;
+}
+.fz-offer { font-family: var(--num); font-size: 12px; color: var(--ink-2); white-space: nowrap; }
+.fz-offer em { font-style: normal; font-weight: 700; }
+.fz-offer em.up { color: var(--up); }
+.fz-offer em.down { color: var(--down); }
+.fz-need { font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.06em; font-size: 11px; color: var(--down); }
+.fz-fits small { font-size: 12px; line-height: 1.35; color: var(--dim); }
+.fz-risk { margin: 12px 14px 14px; padding-top: 8px; border-top: 1px dashed var(--rule); font-size: 13px; color: var(--ink-2); }
+.fz-risk b { color: var(--down); }
+
+/* The combo box borrows Minnesota's purple and gold, since it is about the
+   Vikings and nothing else. */
+.fz-special { padding: 18px; background: linear-gradient(135deg, #24104a, #4f2683 60%, #6b3fa0); border-top: 4px solid #ffc62f; color: #fff; }
+.fz-special-kicker { margin: 0; font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.14em; font-size: 12px; color: #ffc62f; }
+.fz-special h3 { margin: 2px 0 6px; font-family: var(--cond); text-transform: uppercase; font-size: 30px; line-height: 1; }
+.fz-special > p { margin: 0; max-width: 70ch; color: #e8defa; }
+.fz-special-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.fz-special-p {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 10px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  text-decoration: none;
+}
+.fz-special-p:hover { background: rgba(255, 255, 255, 0.14); }
+.fz-special-photo { position: relative; grid-row: 1 / 3; display: block; aspect-ratio: 350 / 254; overflow: hidden; background: #fff; }
+.fz-special-p b { align-self: end; }
+.fz-special-p small { align-self: start; }
+.fz-special-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fz-special-photo span { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--cond); font-size: 28px; color: #4f2683; }
+.fz-special-p b { font-family: var(--cond); text-transform: uppercase; font-size: 16px; }
+.fz-special-p small { font-size: 12px; color: #d4c6ee; }
+.fz-special-sum { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 14px 0 0; }
+.fz-special-sum dt { font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.12em; font-size: 11px; color: #ffc62f; }
+.fz-special-sum dd { margin: 0; font-family: var(--cond); font-size: 32px; line-height: 1; }
+.fz-special-sum small { display: block; font-family: var(--body); font-size: 12px; color: #d4c6ee; }
+
+.fz-map-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--rule); }
+.fz-map td.player-name small { display: block; font-family: var(--num); font-weight: 400; font-size: 11px; color: var(--dim); }
+.fz-map th.num { text-align: center; }
+.fz-cell { width: 15%; text-align: center; font-family: var(--num); font-weight: 700; font-size: 15px; }
+.fz-cell.fz-rgood { background: #e3f4ea; color: #0c5a37; }
+.fz-cell.fz-rmid { background: #fbf3dc; color: #6b5000; }
+.fz-cell.fz-rbad { background: #fbe4e1; color: #9b1c13; }
+.fz-cell.is-need { box-shadow: inset 0 0 0 2px var(--down); }
+.fz-cell i { display: block; font-style: normal; font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.1em; font-size: 9px; }
+.fz-map-note { margin: 6px 0 0; font-size: 12px; color: var(--dim); }
+
+.fz-chests { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.fz-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.fz-chip { display: inline-flex; align-items: baseline; gap: 6px; padding: 3px 7px; border: 1px solid var(--rule); font-family: var(--num); font-size: 12px; }
+.fz-chip b { font-family: var(--cond); font-size: 14px; }
+.fz-chest-note { margin: 8px 0 0; font-size: 12px; color: var(--down); }
+
+.fz-colophon { margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 12px; line-height: 1.5; color: var(--dim); }
+.fz-sources a { white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fz-wire-track,
+  .fz-live::before { animation: none; }
+}
+
+@media (max-width: 900px) {
+  .fz-hero-grid { grid-template-columns: 1fr; }
+  .fz-clock { min-width: 0; }
+  .fz-sellers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .fz-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fz-facts div:nth-child(2) { border-right: 0; }
+  .fz-facts div:nth-child(-n + 2) { border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+  .fz-sellers,
+  .fz-board,
+  .fz-special-row { grid-template-columns: 1fr; }
+  .fz-photo { width: 108px; }
+  .fz-name { font-size: 21px; }
+  .fz-clock-digits b { font-size: 26px; }
+  .fz-map td,
+  .fz-map th { padding-left: 8px; padding-right: 8px; }
+}

@@ -1,0 +1,2144 @@
+<!doctype html>
+<html lang="en" style="--accent: #c41e2a">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0e13" />
+    <title>SnSAllStars | Dynasty Dashboard</title>
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="../static/fonts/barlow-condensed-700-latin.woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+
+    <header class="site-header">
+      <div class="masthead-top">
+        <h1><span class="wordmark">SnSAllStars</span></h1>
+        
+      <span class="phase-switch phase-switch-head">
+        
+          <a
+            href="../inseason/index.html"
+            
+          >In-season</a>
+        
+          <a
+            href="../offseason/index.html"
+            class="on" aria-current="true"
+          >Off-season</a>
+        
+      </span>
+    <button
+          type="button"
+          class="nav-burger"
+          id="nav-burger"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <p class="timestamp">
+          <span class="meta-tags"><span class="badge-meta"><span class="k">Format</span> <b>Superflex</b></span>
+            <span class="badge-meta"><span class="k">Values</span> <b>Raw</b></span>
+            <span class="badge-meta"><span class="k">Keepers</span> <b>Top 14</b></span>
+            <span class="badge-meta"><span class="k">Updated</span> <b>2026-12-02 00:30 UTC</b></span>
+          </span>
+        </p>
+      </div>
+      <nav id="site-nav">
+          <a
+            href="index.html"
+            
+          >Depth Charts</a>
+        
+          <a
+            href="free-agents.html"
+            
+          >Free Agents</a>
+        
+          <a
+            href="free-agent-interest.html"
+            
+          >Who Wants Them</a>
+        
+          <a
+            href="writeups.html"
+            class="on"
+          >Seasonal Articles</a>
+        
+          <a
+            href="power-rankings.html"
+            
+          >Power Rankings</a>
+        
+          <a
+            href="draft-board.html"
+            
+          >Draft Board</a>
+        
+          <a
+            href="draft-pick-rankings.html"
+            
+          >Pick Rankings</a>
+        
+          <a
+            href="trade-evaluator.html"
+            
+          >Offseason Trade Evaluator</a>
+        
+          <a
+            href="league-info.html"
+            
+          >League Info</a>
+        
+        
+      <span class="phase-switch phase-switch-drawer">
+        
+          <a
+            href="../inseason/index.html"
+            
+          >In-season</a>
+        
+          <a
+            href="../offseason/index.html"
+            class="on" aria-current="true"
+          >Off-season</a>
+        
+      </span>
+    
+      </nav>
+    </header>
+
+    <script>
+      // Drawer toggle. Scripted rather than a checkbox hack so the button
+      // carries real aria-expanded state; the <noscript> below leaves the nav
+      // open if this never runs, so the menu is never unreachable.
+      (function () {
+        var burger = document.getElementById("nav-burger");
+        var nav = document.getElementById("site-nav");
+        if (!burger || !nav) return;
+
+        function setOpen(open) {
+          burger.setAttribute("aria-expanded", String(open));
+          nav.classList.toggle("is-open", open);
+        }
+
+        burger.addEventListener("click", function () {
+          setOpen(burger.getAttribute("aria-expanded") !== "true");
+        });
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && burger.getAttribute("aria-expanded") === "true") {
+            setOpen(false);
+            burger.focus();
+          }
+        });
+      })();
+    </script>
+    <noscript>
+      <style>
+        #site-nav { display: flex !important; }
+        .nav-burger { display: none !important; }
+      </style>
+    </noscript>
+
+    
+      <section class="stat-strip">
+        <div class="stat">
+          <span class="k">Teams</span>
+          <span class="v">12</span>
+        </div>
+        
+          <div class="stat">
+            <span class="k">Most valuable asset</span>
+            <span class="v">
+              9,999
+              <small>Jaxon Smith-Njigba</small>
+            </span>
+          </div>
+        
+        
+          <div class="stat">
+            <span class="k">Biggest riser</span>
+            <span class="v delta-up">
+              +1368
+              <small>Emmett Johnson</small>
+            </span>
+          </div>
+        
+        
+          <div class="stat">
+            <span class="k">Biggest faller</span>
+            <span class="v delta-down">
+              -1056
+              <small>Deshaun Watson</small>
+            </span>
+          </div>
+        
+      </section>
+    
+
+    
+
+    <main>
+      
+  
+  
+  <div class="wu-crumb">
+    <a href="writeups.html">&#8592; Seasonal Articles</a>
+    <span>Week 13 2026</span>
+  </div>
+
+  <article class="fz">
+
+    <header class="fz-hero">
+      <div class="fz-wire" aria-label="Deadline wire">
+        <span class="fz-wire-tag">Wire</span>
+        <div class="fz-wire-window">
+          <div class="fz-wire-track">
+            <span>SHOUGH LISTED OUT UNTIL 3 JAN · OUTFORTHESEASON IN THE QB MARKET</span><span>HURTS OUT FOR THE YEAR · BUCKEYE AIR RAID STARTING MASON RUDOLPH</span><span>LAMAR ON IR UNTIL 27 DEC · aPUKALYPSE NOW NEEDS A BRIDGE</span><span>EMERGENCY ROOM ELIMINATED AT 0–12 · EVERYTHING MUST GO</span><span>THE REAL VIKINGS PAID A 3RD FOR KIRK COUSINS</span><span>JOE MILTON: PRACTICE SQUAD IN OCTOBER, 31.7 IN WEEK 12</span><span>DIRTY SHORTS OWN 5 OF THE 13 NAMES AND THE LAST PLAYOFF SEAT</span><span>PLAYOFFS START WEEK 15 · TOP EIGHT GET IN</span><span aria-hidden="true">SHOUGH LISTED OUT UNTIL 3 JAN · OUTFORTHESEASON IN THE QB MARKET</span><span aria-hidden="true">HURTS OUT FOR THE YEAR · BUCKEYE AIR RAID STARTING MASON RUDOLPH</span><span aria-hidden="true">LAMAR ON IR UNTIL 27 DEC · aPUKALYPSE NOW NEEDS A BRIDGE</span><span aria-hidden="true">EMERGENCY ROOM ELIMINATED AT 0–12 · EVERYTHING MUST GO</span><span aria-hidden="true">THE REAL VIKINGS PAID A 3RD FOR KIRK COUSINS</span><span aria-hidden="true">JOE MILTON: PRACTICE SQUAD IN OCTOBER, 31.7 IN WEEK 12</span><span aria-hidden="true">DIRTY SHORTS OWN 5 OF THE 13 NAMES AND THE LAST PLAYOFF SEAT</span><span aria-hidden="true">PLAYOFFS START WEEK 15 · TOP EIGHT GET IN</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="fz-hero-grid">
+        <div class="fz-hero-copy">
+          <p class="fz-kicker"><span class="fz-live">Live</span><span>Deadline Frenzy &#183; Week 13 &#183; SnSAllStars</span></p>
+          <h2 class="fz-title">Thirteen rentals. Eight days. Somebody&#39;s getting fleeced.</h2>
+          <p class="fz-standfirst">EIGHT DAYS, folks. Thirteen rentals. Six contenders with holes you could drive a truck through. This is the SnS big board: every cheap, useful player the sellers should be moving, what he'll cost in 2027 picks, and which contenders should be calling. It's ranked by how much he helps and how gettable he is. Phones on. Let's GO.</p>
+        </div>
+        <div class="fz-clock" data-target="2026-12-09T05:00:00Z">
+          <p class="fz-clock-label">Until deadline day &#183; 9 December</p>
+          <div class="fz-clock-digits">
+            <div><b data-unit="d">8</b><span>Days</span></div>
+            <div><b data-unit="h">--</b><span>Hrs</span></div>
+            <div><b data-unit="m">--</b><span>Min</span></div>
+            <div><b data-unit="s">--</b><span>Sec</span></div>
+          </div>
+          <p class="fz-clock-note">Counting down to the start of deadline day, Eastern time.</p>
+        </div>
+      </div>
+
+      <dl class="fz-facts">
+        
+          <div><dt>On the board</dt><dd>13<small>every rental from Week 13&#39;s shopping lists</small></dd></div>
+        
+          <div><dt>Sellers</dt><dd>5<small>from eliminated to holding the last seat</small></dd></div>
+        
+          <div><dt>Shopping</dt><dd>6<small>G.G.G is standing pat</small></dd></div>
+        
+          <div><dt>Playoffs</dt><dd>Top 8<small>from Week 15; two regular-season weeks left</small></dd></div>
+        
+      </dl>
+    </header>
+
+    <section class="fz-section">
+      <h3 class="fz-h3">The sellers <span>who's taking calls, and how badly</span></h3>
+      <div class="fz-sellers">
+        
+          <div class="fz-seller fz-odds-4">
+            <div class="fz-seller-head"><b>Emergency Room</b><span>0–12 &#183; 12th</span></div>
+            <p class="fz-status">Eliminated</p>
+            <p class="fz-seller-note">Can&#39;t reach six wins. Everything must go.</p>
+            <p class="fz-seller-count"><b>2</b> on the board</p>
+          </div>
+        
+          <div class="fz-seller fz-odds-3">
+            <div class="fz-seller-head"><b>Extended Warranty</b><span>4–8 &#183; 11th</span></div>
+            <p class="fz-status">Two back, two to play</p>
+            <p class="fz-seller-note">Needs to win out and get help.</p>
+            <p class="fz-seller-count"><b>3</b> on the board</p>
+          </div>
+        
+          <div class="fz-seller fz-odds-3">
+            <div class="fz-seller-head"><b>Allen or Nothing</b><span>4–8 &#183; 10th</span></div>
+            <p class="fz-status">Two back, two to play</p>
+            <p class="fz-seller-note">Needs to win out and get help.</p>
+            <p class="fz-seller-count"><b>2</b> on the board</p>
+          </div>
+        
+          <div class="fz-seller fz-odds-2">
+            <div class="fz-seller-head"><b>The Goonies</b><span>5–7 &#183; 9th</span></div>
+            <p class="fz-status">One game out</p>
+            <p class="fz-seller-note">Still alive, so the phone might ring both ways.</p>
+            <p class="fz-seller-count"><b>1</b> on the board</p>
+          </div>
+        
+          <div class="fz-seller fz-odds-1">
+            <div class="fz-seller-head"><b>Dirty Shorts</b><span>6–6 &#183; 8th</span></div>
+            <p class="fz-status">Holding the last seat</p>
+            <p class="fz-seller-note">In the playoffs today, and owns five names on this board.</p>
+            <p class="fz-seller-count"><b>5</b> on the board</p>
+          </div>
+        
+      </div>
+    </section>
+
+    <section class="fz-section">
+      <h3 class="fz-h3">The big board <span>13 rentals, ranked</span></h3>
+      
+        <div class="fz-tier">
+          <h4><span>Tier 1</span>Phones are ringing</h4>
+          <p>Producing now, on a roster with nothing left to play for.</p>
+        </div>
+        <div class="fz-board">
+          
+            <article class="fz-card" id="rank-1" style="--team: #aa0000">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">ME</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/2216.jpg"
+                       alt="Mike Evans" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">1</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 5 of 5" aria-label="Heat 5 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-3">Two back, two to play</span></div>
+                  <h5 class="fz-name">Mike Evans</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-wr">WR</span>
+                    <span>SF #5 &#183; 33</span>
+                  </p>
+                  <p class="fz-owner">On <b>Allen or Nothing</b> &#183; 4–8</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">Thirty-three, a Niner, and back.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>12.5</dd></div>
+                <div><dt>WR rank</dt><dd>WR16</dd></div>
+                <div><dt>Last 3</dt><dd>24.8</dd></div>
+                <div><dt>KTC</dt><dd>3,406</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 13.9, 6.9, 10.9, 10.1, 22.8, 10.9, 0, 0, 0, 0, 19.9, 4.9">
+                
+                  <span class="fz-bar" style="height: 43.4%" title="Week 1: 13.9"></span>
+                
+                  <span class="fz-bar" style="height: 21.6%" title="Week 2: 6.9"></span>
+                
+                  <span class="fz-bar" style="height: 34.1%" title="Week 3: 10.9"></span>
+                
+                  <span class="fz-bar" style="height: 31.6%" title="Week 4: 10.1"></span>
+                
+                  <span class="fz-bar" style="height: 71.2%" title="Week 5: 22.8"></span>
+                
+                  <span class="fz-bar" style="height: 34.1%" title="Week 6: 10.9"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 7: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 8: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 9: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 10: 0"></span>
+                
+                  <span class="fz-bar" style="height: 62.2%" title="Week 11: 19.9"></span>
+                
+                  <span class="fz-bar" style="height: 15.3%" title="Week 12: 4.9"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Folks, Mike Evans has been doing this since 2014 and he is STILL doing it: 12.5 a game, 16th among SnS receivers, and 19.9 in his first game back from the Achilles. Allen or Nothing is two games out with two to play. That&#39;s not a playoff race, that&#39;s a eulogy. Two contenders need a receiver. One phone call.</p>
+              <p class="fz-word"><b>The word</b> Signed with San Francisco in March after 12 seasons in Tampa. Left the 19 October game with a sore Achilles and didn&#39;t score again until Week 11.
+                <a href="https://abc7news.com/post/49ers-wr-mike-evans-achilles-tendinitis-injury-explained/20045864/" rel="noopener" target="_blank">ABC7 News</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Mid 2nd</b>
+                  <small>3,406 vs 3,480</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>LoUdPaXx President 2.07</b>
+                    <small>3,450 &#183; +44</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>OutForTheSeason</b>
+                        <span class="fz-offer">2.11 &#183; 3,170 <em class="down">-236</em></span>
+                      </div>
+                      <span class="fz-need">Needs WR &#183; ranks 7</span>
+                      <small>Deebo Samuel is questionable; KC Concepcion Jr. is in the flex at 8.1 a game</small>
+                    </li>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>LoUdPaXx President</b>
+                        <span class="fz-offer">2.07 &#183; 3,450 <em class="up">+44</em></span>
+                      </div>
+                      <span class="fz-need">Needs WR &#183; ranks 10</span>
+                      <small>Davante Adams on IR until 13 Dec; DK Metcalf starts at 8.0 a game</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> An Achilles, at 33. His second game back was 4.9.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-2" style="--team: #4f2683">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">TH</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/5844.jpg"
+                       alt="T.J. Hockenson" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">2</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 5 of 5" aria-label="Heat 5 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-4">Eliminated</span></div>
+                  <h5 class="fz-name">T.J. Hockenson</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-te">TE</span>
+                    <span>MIN #87 &#183; 29</span>
+                  </p>
+                  <p class="fz-owner">On <b>Emergency Room</b> &#183; 0–12</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">The best tight end on the cheapest shelf.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>9.3</dd></div>
+                <div><dt>TE rank</dt><dd>TE7</dd></div>
+                <div><dt>Last 3</dt><dd>24.3</dd></div>
+                <div><dt>KTC</dt><dd>3,039</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 11.6, 4.4, 2.1, 18.4, 1.2, 0, 11.5, 13.8, 5.3, 0, 8.5, 15.8">
+                
+                  <span class="fz-bar" style="height: 36.2%" title="Week 1: 11.6"></span>
+                
+                  <span class="fz-bar" style="height: 13.8%" title="Week 2: 4.4"></span>
+                
+                  <span class="fz-bar" style="height: 6.6%" title="Week 3: 2.1"></span>
+                
+                  <span class="fz-bar" style="height: 57.5%" title="Week 4: 18.4"></span>
+                
+                  <span class="fz-bar" style="height: 4%" title="Week 5: 1.2"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 6: 0"></span>
+                
+                  <span class="fz-bar" style="height: 35.9%" title="Week 7: 11.5"></span>
+                
+                  <span class="fz-bar" style="height: 43.1%" title="Week 8: 13.8"></span>
+                
+                  <span class="fz-bar" style="height: 16.6%" title="Week 9: 5.3"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 10: 0"></span>
+                
+                  <span class="fz-bar" style="height: 26.6%" title="Week 11: 8.5"></span>
+                
+                  <span class="fz-bar" style="height: 49.4%" title="Week 12: 15.8"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Emergency Room is ELIMINATED. Nothing on that roster can help it win a game that matters this year. Hockenson is seventh among SnS tight ends in points per game, just went for 15.8, and three contenders need a tight end. That&#39;s a bidding war, baby.</p>
+              <p class="fz-word"><b>The word</b> Minnesota&#39;s quarterback is Kirk Cousins again after a November trade, and Hockenson has 24.3 points in his last two games.
+                <a href="https://www.vikings.com/news/longform/rock-solid-tj-hockenson-reliable-in-multiple-roles" rel="noopener" target="_blank">Vikings.com</a><a href="https://abc30.com/post/sources-vikings-have-identified-raiders-qb-kirk-cousins-prime-trade-target/20030569/" rel="noopener" target="_blank">ABC30</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 2nd</b>
+                  <small>3,039 vs 3,238</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>Gronkamole and Chips 2.12</b>
+                    <small>3,033 &#183; -6</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>Gronkamole and Chips</b>
+                        <span class="fz-offer">2.12 &#183; 3,033 <em class="down">-6</em></span>
+                      </div>
+                      <span class="fz-need">Needs TE &#183; ranks 8</span>
+                      <small>Tucker Kraft: 5.7 points in the last four weeks</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>aPukalypse Now</b>
+                        <span class="fz-offer">3.10 &#183; 2,541 <em class="down">-498</em></span>
+                      </div>
+                      <span class="fz-need">Needs TE &#183; ranks 12</span>
+                      <small>Tyler Warren: 19.8 points in the last four weeks</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Bo Knows Football</b>
+                        <span class="fz-offer">3.06 &#183; 2,607 <em class="down">-432</em></span>
+                      </div>
+                      <span class="fz-need">Needs TE &#183; ranks 9</span>
+                      <small>Evan Engram starts at 5.2 a game</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> Three of his last five weeks were under 10.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-3" style="--team: #125740">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">GS</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/1373.jpg"
+                       alt="Geno Smith" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">3</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 4 of 5" aria-label="Heat 4 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-3">Two back, two to play</span></div>
+                  <h5 class="fz-name">Geno Smith</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-qb">QB</span>
+                    <span>NYJ #7 &#183; 36</span>
+                  </p>
+                  <p class="fz-owner">On <b>Extended Warranty</b> &#183; 4–8</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">Thirty-six years old and still the Jets&#39; QB1.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>14.4</dd></div>
+                <div><dt>QB rank</dt><dd>QB23</dd></div>
+                <div><dt>Last 3</dt><dd>38.9</dd></div>
+                <div><dt>KTC</dt><dd>2,456</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 9.3, 15.58, 26.04, 8.76, 9.98, 12.98, 24.48, 19.0, 7.4, 5.92, 19.44, 13.52">
+                
+                  <span class="fz-bar" style="height: 29.1%" title="Week 1: 9.3"></span>
+                
+                  <span class="fz-bar" style="height: 48.7%" title="Week 2: 15.58"></span>
+                
+                  <span class="fz-bar" style="height: 81.4%" title="Week 3: 26.04"></span>
+                
+                  <span class="fz-bar" style="height: 27.4%" title="Week 4: 8.76"></span>
+                
+                  <span class="fz-bar" style="height: 31.2%" title="Week 5: 9.98"></span>
+                
+                  <span class="fz-bar" style="height: 40.6%" title="Week 6: 12.98"></span>
+                
+                  <span class="fz-bar" style="height: 76.5%" title="Week 7: 24.48"></span>
+                
+                  <span class="fz-bar" style="height: 59.4%" title="Week 8: 19.0"></span>
+                
+                  <span class="fz-bar" style="height: 23.1%" title="Week 9: 7.4"></span>
+                
+                  <span class="fz-bar" style="height: 18.5%" title="Week 10: 5.92"></span>
+                
+                  <span class="fz-bar" style="height: 60.8%" title="Week 11: 19.44"></span>
+                
+                  <span class="fz-bar" style="height: 42.2%" title="Week 12: 13.52"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Geno hurt his ankle against Buffalo, kept the job, and went 19.4 and 13.5 on it. That is a GROWN MAN. Extended Warranty is two back with two to play and is building around Emmett Johnson, not a 36-year-old. Three contenders need a quarterback. This is the most obvious trade in the league.</p>
+              <p class="fz-word"><b>The word</b> Left the 15 November loss to Buffalo with an ankle injury. Coach Aaron Glenn kept him as QB1, and he hasn&#39;t missed a week since.
+                <a href="https://www.tsn.ca/nfl/article/smith-remains-jets-qb1-despite-ankle-injury-coach-glenn-says-n1-50502082/" rel="noopener" target="_blank">TSN</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 3rd</b>
+                  <small>2,456 vs 2,533</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>OutForTheSeason 3.11</b>
+                    <small>2,466 &#183; +10</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>OutForTheSeason</b>
+                        <span class="fz-offer">3.11 &#183; 2,466 <em class="up">+10</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 7</span>
+                      <small>Shough out until 3 Jan; Kyler Murray hasn&#39;t scored since Week 8</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>aPukalypse Now</b>
+                        <span class="fz-offer">3.10 &#183; 2,541 <em class="up">+85</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 12</span>
+                      <small>Lamar on IR until 27 Dec; Drew Lock has 0 in the last two weeks</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">3.09 &#183; 2,556 <em class="up">+100</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; Hurts on IR</span>
+                      <small>Hurts out for the year; Mason Rudolph has 10.8 points all season</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> The ankle, and 7.4 and 5.9 in two of his last four.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-4" style="--team: #d50a0a">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">BM</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/4892.jpg"
+                       alt="Baker Mayfield" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">4</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 4 of 5" aria-label="Heat 4 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-4">Eliminated</span></div>
+                  <h5 class="fz-name">Baker Mayfield</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-qb">QB</span>
+                    <span>TB #6 &#183; 31</span>
+                  </p>
+                  <p class="fz-owner">On <b>Emergency Room</b> &#183; 0–12</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">36.0 points in two weeks. Off a winless roster.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>11.4</dd></div>
+                <div><dt>QB rank</dt><dd>QB30</dd></div>
+                <div><dt>Last 3</dt><dd>36.0</dd></div>
+                <div><dt>KTC</dt><dd>3,420</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 11.64, 13.18, 12.28, 0, 0, 0, 6.66, 1.4, 9.72, 0, 19.08, 16.92">
+                
+                  <span class="fz-bar" style="height: 36.4%" title="Week 1: 11.64"></span>
+                
+                  <span class="fz-bar" style="height: 41.2%" title="Week 2: 13.18"></span>
+                
+                  <span class="fz-bar" style="height: 38.4%" title="Week 3: 12.28"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 4: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 5: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 6: 0"></span>
+                
+                  <span class="fz-bar" style="height: 20.8%" title="Week 7: 6.66"></span>
+                
+                  <span class="fz-bar" style="height: 4.4%" title="Week 8: 1.4"></span>
+                
+                  <span class="fz-bar" style="height: 30.4%" title="Week 9: 9.72"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 10: 0"></span>
+                
+                  <span class="fz-bar" style="height: 59.6%" title="Week 11: 19.08"></span>
+                
+                  <span class="fz-bar" style="height: 52.9%" title="Week 12: 16.92"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Baker dislocated his throwing thumb in September, missed three games, came back, tweaked an ankle, and has 36.0 in his last two. Emergency Room&#39;s season is over. Baker&#39;s doesn&#39;t have to be. aPukalypse Now needs a quarterback until Lamar&#39;s back, and these two teams have done a quarterback deal before.</p>
+              <p class="fz-word"><b>The word</b> Dislocated his right thumb in Week 3 and was expected to miss at least three weeks. A Week 11 ankle scare didn&#39;t cost him a start: 19.1, then 16.9.
+                <a href="https://www.ajc.com/news/2026/09/baker-mayfield-is-expected-to-miss-at-least-3-weeks-after-dislocating-his-right-thumb/" rel="noopener" target="_blank">AJC</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Mid 2nd</b>
+                  <small>3,420 vs 3,480</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>Buckeye Air Raid 2.09</b>
+                    <small>3,329 &#183; -91</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>OutForTheSeason</b>
+                        <span class="fz-offer">2.11 &#183; 3,170 <em class="down">-250</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 7</span>
+                      <small>Shough out until 3 Jan; Kyler Murray hasn&#39;t scored since Week 8</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>aPukalypse Now</b>
+                        <span class="fz-offer">3.10 &#183; 2,541 <em class="down">-879</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 12</span>
+                      <small>Lamar on IR until 27 Dec; Drew Lock has 0 in the last two weeks</small>
+                    </li>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">2.09 &#183; 3,329 <em class="down">-91</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; Hurts on IR</span>
+                      <small>Hurts out for the year; Mason Rudolph has 10.8 points all season</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> 11.4 a game for the season, with four blank weeks.</p>
+            </article>
+          
+        </div>
+      
+        <div class="fz-tier">
+          <h4><span>Tier 2</span>Worth the call</h4>
+          <p>Real help, but with a catch: a small sample, a seller still in the race, or a birthday.</p>
+        </div>
+        <div class="fz-board">
+          
+            <article class="fz-card" id="rank-5" style="--team: #004c54">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">JM</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/11557.jpg"
+                       alt="Joe Milton" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">5</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 4 of 5" aria-label="Heat 4 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-2">One game out</span></div>
+                  <h5 class="fz-name">Joe Milton</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-qb">QB</span>
+                    <span>PHI #14 &#183; 26</span>
+                  </p>
+                  <p class="fz-owner">On <b>The Goonies</b> &#183; 5–7</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">Practice squad in October. 31.7 in Week 12.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>17.1</dd></div>
+                <div><dt>QB rank</dt><dd><span title="Too few games to rank">3 gms</span></dd></div>
+                <div><dt>Last 3</dt><dd>38.1</dd></div>
+                <div><dt>KTC</dt><dd>2,444</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 0, 0, 0, 0, 0, 0, 0, 0, 13.16, 0, 6.34, 31.74">
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 1: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 2: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 3: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 4: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 5: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 6: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 7: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 8: 0"></span>
+                
+                  <span class="fz-bar" style="height: 41.1%" title="Week 9: 13.16"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 10: 0"></span>
+                
+                  <span class="fz-bar" style="height: 19.8%" title="Week 11: 6.34"></span>
+                
+                  <span class="fz-bar" style="height: 99.2%" title="Week 12: 31.74"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Philadelphia signed him off Dallas&#39;s practice squad as an EMERGENCY THIRD QUARTERBACK. Six weeks later he hung 31.7. You cannot make this up. The Goonies are one game out and start him in their superflex slot, so they might keep him. But Buckeye Air Raid is starting Mason Rudolph because Jalen Hurts, the man Milton replaced, is on Buckeye&#39;s IR. Buy your own guy&#39;s replacement. That&#39;s poetry.</p>
+              <p class="fz-word"><b>The word</b> Signed off the Cowboys&#39; practice squad on 16 October, the day before Hurts went on IR. Philadelphia made him the starter for Week 9.
+                <a href="https://fox29.com/sports/eagles-sign-qb-joe-milton-off-cowboys-practice-squad-hurts-sidelined-mckee-starting" rel="noopener" target="_blank">FOX 29</a><a href="https://www.inquirer.com/eagles/joe-milton-starting-quarterback-eagles-week-9-20261104.html" rel="noopener" target="_blank">Philadelphia Inquirer</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 3rd</b>
+                  <small>2,444 vs 2,533</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>OutForTheSeason 3.11</b>
+                    <small>2,466 &#183; +22</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>OutForTheSeason</b>
+                        <span class="fz-offer">3.11 &#183; 2,466 <em class="up">+22</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 7</span>
+                      <small>Shough out until 3 Jan; Kyler Murray hasn&#39;t scored since Week 8</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>aPukalypse Now</b>
+                        <span class="fz-offer">3.10 &#183; 2,541 <em class="up">+97</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 12</span>
+                      <small>Lamar on IR until 27 Dec; Drew Lock has 0 in the last two weeks</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">3.09 &#183; 2,556 <em class="up">+112</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; Hurts on IR</span>
+                      <small>Hurts out for the year; Mason Rudolph has 10.8 points all season</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> Three games of evidence, and one of them was 6.3.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-6" style="--team: #4f2683">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">KC</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/1166.jpg"
+                       alt="Kirk Cousins" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">6</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 3 of 5" aria-label="Heat 3 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-1">Holding the last seat</span></div>
+                  <h5 class="fz-name">Kirk Cousins</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-qb">QB</span>
+                    <span>MIN #8 &#183; 38</span>
+                  </p>
+                  <p class="fz-owner">On <b>Dirty Shorts</b> &#183; 6–6</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">The real Vikings paid a third. So can you.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>17.9</dd></div>
+                <div><dt>QB rank</dt><dd>QB14</dd></div>
+                <div><dt>Last 3</dt><dd>35.0</dd></div>
+                <div><dt>KTC</dt><dd>3,066</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 15.8, 21.22, 22.22, 23.6, 13.72, 19.52, 20.4, 28.18, 15.64, 16.38, 8.4, 10.24">
+                
+                  <span class="fz-bar" style="height: 49.4%" title="Week 1: 15.8"></span>
+                
+                  <span class="fz-bar" style="height: 66.3%" title="Week 2: 21.22"></span>
+                
+                  <span class="fz-bar" style="height: 69.4%" title="Week 3: 22.22"></span>
+                
+                  <span class="fz-bar" style="height: 73.8%" title="Week 4: 23.6"></span>
+                
+                  <span class="fz-bar" style="height: 42.9%" title="Week 5: 13.72"></span>
+                
+                  <span class="fz-bar" style="height: 61.0%" title="Week 6: 19.52"></span>
+                
+                  <span class="fz-bar" style="height: 63.7%" title="Week 7: 20.4"></span>
+                
+                  <span class="fz-bar" style="height: 88.1%" title="Week 8: 28.18"></span>
+                
+                  <span class="fz-bar" style="height: 48.9%" title="Week 9: 15.64"></span>
+                
+                  <span class="fz-bar" style="height: 51.2%" title="Week 10: 16.38"></span>
+                
+                  <span class="fz-bar" style="height: 26.2%" title="Week 11: 8.4"></span>
+                
+                  <span class="fz-bar" style="height: 32.0%" title="Week 12: 10.24"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Minnesota traded a third-round pick to Las Vegas for him in November. IN REAL LIFE. He&#39;s 38, 17.9 a game, 14th among SnS quarterbacks, and the best passer on this board. The catch: Dirty Shorts hold the eighth and last playoff seat, and he&#39;s their starter. Somebody has to make them an offer they can&#39;t refuse.</p>
+              <p class="fz-word"><b>The word</b> Minnesota sent a third-round pick to Las Vegas to bring him back, and has already talked to him about staying for 2027.
+                <a href="https://abc30.com/post/sources-vikings-have-identified-raiders-qb-kirk-cousins-prime-trade-target/20030569/" rel="noopener" target="_blank">ABC30</a><a href="https://www.tsn.ca/nfl/article/report-vikings-want-to-keep-cousins-talked-to-qb-about-staying-in-2027-n1-50484865/" rel="noopener" target="_blank">TSN</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 2nd</b>
+                  <small>3,066 vs 3,238</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>OutForTheSeason 2.11</b>
+                    <small>3,170 &#183; +104</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>OutForTheSeason</b>
+                        <span class="fz-offer">2.11 &#183; 3,170 <em class="up">+104</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 7</span>
+                      <small>Shough out until 3 Jan; Kyler Murray hasn&#39;t scored since Week 8</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>aPukalypse Now</b>
+                        <span class="fz-offer">3.10 &#183; 2,541 <em class="down">-525</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 12</span>
+                      <small>Lamar on IR until 27 Dec; Drew Lock has 0 in the last two weeks</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">2.09 &#183; 3,329 <em class="up">+263</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; Hurts on IR</span>
+                      <small>Hurts out for the year; Mason Rudolph has 10.8 points all season</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> 18.6 points in his last two games combined.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-7" style="--team: #4f2683">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">AJ</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/4199.jpg"
+                       alt="Aaron Jones Sr." width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">7</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 3 of 5" aria-label="Heat 3 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-3">Two back, two to play</span></div>
+                  <h5 class="fz-name">Aaron Jones Sr.</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-rb">RB</span>
+                    <span>MIN #33 &#183; 32</span>
+                  </p>
+                  <p class="fz-owner">On <b>Allen or Nothing</b> &#183; 4–8</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">Double figures, three weeks running.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>10.0</dd></div>
+                <div><dt>RB rank</dt><dd>RB28</dd></div>
+                <div><dt>Last 3</dt><dd>35.3</dd></div>
+                <div><dt>KTC</dt><dd>2,422</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 10.0, 10.5, 11.7, 14.8, 17.2, 0, 3.1, 5.0, 2.6, 12.0, 10.8, 12.5">
+                
+                  <span class="fz-bar" style="height: 31.2%" title="Week 1: 10.0"></span>
+                
+                  <span class="fz-bar" style="height: 32.8%" title="Week 2: 10.5"></span>
+                
+                  <span class="fz-bar" style="height: 36.6%" title="Week 3: 11.7"></span>
+                
+                  <span class="fz-bar" style="height: 46.2%" title="Week 4: 14.8"></span>
+                
+                  <span class="fz-bar" style="height: 53.8%" title="Week 5: 17.2"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 6: 0"></span>
+                
+                  <span class="fz-bar" style="height: 9.7%" title="Week 7: 3.1"></span>
+                
+                  <span class="fz-bar" style="height: 15.6%" title="Week 8: 5.0"></span>
+                
+                  <span class="fz-bar" style="height: 8.1%" title="Week 9: 2.6"></span>
+                
+                  <span class="fz-bar" style="height: 37.5%" title="Week 10: 12.0"></span>
+                
+                  <span class="fz-bar" style="height: 33.8%" title="Week 11: 10.8"></span>
+                
+                  <span class="fz-bar" style="height: 39.1%" title="Week 12: 12.5"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Thirty-two years old, took a pay cut to stay in Minnesota, and has gone 12.0, 10.8, 12.5 the last three weeks like a METRONOME. Allen or Nothing is two back with two to play. Buckeye Air Raid has the 11th-best backs in the league. This is a lunch-break trade.</p>
+              <p class="fz-word"><b>The word</b> Restructured his contract to stay with the Vikings for 2026, cutting his base salary to $5.5 million.
+                <a href="https://www.espn.com/nfl/player/_/id/3042519" rel="noopener" target="_blank">ESPN</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 3rd</b>
+                  <small>2,422 vs 2,533</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>Buckeye Air Raid 3.09</b>
+                    <small>2,556 &#183; +134</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">3.09 &#183; 2,556 <em class="up">+134</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 11</span>
+                      <small>Zach Charbonnet at 7.8 a game; Jeremiyah Love has 2.3 since Week 5</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>LoUdPaXx President</b>
+                        <span class="fz-offer">3.07 &#183; 2,587 <em class="up">+165</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 7</span>
+                      <small>Cam Skattebo is questionable; MarShawn Lloyd is next at 5.3 a game</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Bo Knows Football</b>
+                        <span class="fz-offer">3.06 &#183; 2,607 <em class="up">+185</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 10</span>
+                      <small>Jaylen Warren: 15.6 points in the last four weeks</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> He&#39;s 32, and Week 9 was 2.6.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-8" style="--team: #e31837">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">TK</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/1466.jpg"
+                       alt="Travis Kelce" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">8</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 3 of 5" aria-label="Heat 3 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-1">Holding the last seat</span></div>
+                  <h5 class="fz-name">Travis Kelce</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-te">TE</span>
+                    <span>KC #87 &#183; 37</span>
+                  </p>
+                  <p class="fz-owner">On <b>Dirty Shorts</b> &#183; 6–6</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">If this is the last lap, rent it.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>10.8</dd></div>
+                <div><dt>TE rank</dt><dd>TE5</dd></div>
+                <div><dt>Last 3</dt><dd>35.5</dd></div>
+                <div><dt>KTC</dt><dd>2,803</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 8.6, 20.6, 12.9, 2.5, 0, 7.3, 6.4, 9.2, 15.3, 4.0, 22.4, 9.1">
+                
+                  <span class="fz-bar" style="height: 26.9%" title="Week 1: 8.6"></span>
+                
+                  <span class="fz-bar" style="height: 64.4%" title="Week 2: 20.6"></span>
+                
+                  <span class="fz-bar" style="height: 40.3%" title="Week 3: 12.9"></span>
+                
+                  <span class="fz-bar" style="height: 7.8%" title="Week 4: 2.5"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 5: 0"></span>
+                
+                  <span class="fz-bar" style="height: 22.8%" title="Week 6: 7.3"></span>
+                
+                  <span class="fz-bar" style="height: 20.0%" title="Week 7: 6.4"></span>
+                
+                  <span class="fz-bar" style="height: 28.7%" title="Week 8: 9.2"></span>
+                
+                  <span class="fz-bar" style="height: 47.8%" title="Week 9: 15.3"></span>
+                
+                  <span class="fz-bar" style="height: 12.5%" title="Week 10: 4.0"></span>
+                
+                  <span class="fz-bar" style="height: 70.0%" title="Week 11: 22.4"></span>
+                
+                  <span class="fz-bar" style="height: 28.4%" title="Week 12: 9.1"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Came back for a 14th season and might not come back for a 15th. That makes him the purest rental on the board: 10.8 a game, fifth among SnS tight ends, and 22.4 in Week 11. Gronkamole&#39;s tight end has 5.7 points in four weeks. COMBINED. Dirty Shorts may not sell, because they hold the last playoff seat, but you have to ask.</p>
+              <p class="fz-word"><b>The word</b> Confirmed in March he&#39;d return to Kansas City for a 14th season, after a 6–11 year in 2025.
+                <a href="https://www.skysports.com/nfl/news/12118/13517391/travis-kelce-kansas-city-chiefs-tight-end-set-to-play-14th-season-in-nfl-despite-retirement-rumours" rel="noopener" target="_blank">Sky Sports</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Early 3rd</b>
+                  <small>2,803 vs 2,692</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>Bo Knows Football 3.06</b>
+                    <small>2,607 &#183; -196</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Gronkamole and Chips</b>
+                        <span class="fz-offer">2.12 &#183; 3,033 <em class="up">+230</em></span>
+                      </div>
+                      <span class="fz-need">Needs TE &#183; ranks 8</span>
+                      <small>Tucker Kraft: 5.7 points in the last four weeks</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>aPukalypse Now</b>
+                        <span class="fz-offer">3.10 &#183; 2,541 <em class="down">-262</em></span>
+                      </div>
+                      <span class="fz-need">Needs TE &#183; ranks 12</span>
+                      <small>Tyler Warren: 19.8 points in the last four weeks</small>
+                    </li>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>Bo Knows Football</b>
+                        <span class="fz-offer">3.06 &#183; 2,607 <em class="down">-196</em></span>
+                      </div>
+                      <span class="fz-need">Needs TE &#183; ranks 9</span>
+                      <small>Evan Engram starts at 5.2 a game</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> He&#39;s 37, and five of his last seven weeks were under 10.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-9" style="--team: #5a1414">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">JC</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/12533.jpg"
+                       alt="Jacory Croskey-Merritt" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">9</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 2 of 5" aria-label="Heat 2 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-3">Two back, two to play</span></div>
+                  <h5 class="fz-name">Jacory Croskey-Merritt</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-rb">RB</span>
+                    <span>WAS #22 &#183; 25</span>
+                  </p>
+                  <p class="fz-owner">On <b>Extended Warranty</b> &#183; 4–8</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">Back from IR with 14.7 and 14.7.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>10.3</dd></div>
+                <div><dt>RB rank</dt><dd>RB27</dd></div>
+                <div><dt>Last 3</dt><dd>29.4</dd></div>
+                <div><dt>KTC</dt><dd>3,130</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 12.1, 5.3, 4.8, 6.0, 14.2, 0, 0, 0, 0, 0, 14.7, 14.7">
+                
+                  <span class="fz-bar" style="height: 37.8%" title="Week 1: 12.1"></span>
+                
+                  <span class="fz-bar" style="height: 16.6%" title="Week 2: 5.3"></span>
+                
+                  <span class="fz-bar" style="height: 15.0%" title="Week 3: 4.8"></span>
+                
+                  <span class="fz-bar" style="height: 18.8%" title="Week 4: 6.0"></span>
+                
+                  <span class="fz-bar" style="height: 44.4%" title="Week 5: 14.2"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 6: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 7: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 8: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 9: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 10: 0"></span>
+                
+                  <span class="fz-bar" style="height: 45.9%" title="Week 11: 14.7"></span>
+                
+                  <span class="fz-bar" style="height: 45.9%" title="Week 12: 14.7"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Groin injury, five weeks on the shelf, and he came back like nothing happened: 14.7, then 14.7. The man is a COPY-PASTE machine. He&#39;s 25, so Extended Warranty might want to keep him, but they&#39;re two back with two to play. Running backs win December.</p>
+              <p class="fz-word"><b>The word</b> Went on IR after re-injuring his groin in the Week 5 tie with the Giants. Eligible to return in Week 11, and he did.
+                <a href="https://www.tsn.ca/nfl/article/commanders-place-starting-rb-croskey-merritt-groin-on-ir-n1-50221053/" rel="noopener" target="_blank">TSN</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 2nd</b>
+                  <small>3,130 vs 3,238</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>Buckeye Air Raid 2.09</b>
+                    <small>3,329 &#183; +199</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">2.09 &#183; 3,329 <em class="up">+199</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 11</span>
+                      <small>Zach Charbonnet at 7.8 a game; Jeremiyah Love has 2.3 since Week 5</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>LoUdPaXx President</b>
+                        <span class="fz-offer">2.07 &#183; 3,450 <em class="up">+320</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 7</span>
+                      <small>Cam Skattebo is questionable; MarShawn Lloyd is next at 5.3 a game</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Bo Knows Football</b>
+                        <span class="fz-offer">2.06 &#183; 3,533 <em class="up">+403</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 10</span>
+                      <small>Jaylen Warren: 15.6 points in the last four weeks</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> He has already re-injured that groin once this year.</p>
+            </article>
+          
+        </div>
+      
+        <div class="fz-tier">
+          <h4><span>Tier 3</span>Depth and dart throws</h4>
+          <p>Cheap, and useful in the right lineup.</p>
+        </div>
+        <div class="fz-board">
+          
+            <article class="fz-card" id="rank-10" style="--team: #fb4f14">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">SP</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/4147.jpg"
+                       alt="Samaje Perine" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">10</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 2 of 5" aria-label="Heat 2 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-3">Two back, two to play</span></div>
+                  <h5 class="fz-name">Samaje Perine</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-rb">RB</span>
+                    <span>CIN #34 &#183; 31</span>
+                  </p>
+                  <p class="fz-owner">On <b>Extended Warranty</b> &#183; 4–8</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">Getting better with age. Allegedly.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>6.4</dd></div>
+                <div><dt>RB rank</dt><dd>RB47</dd></div>
+                <div><dt>Last 3</dt><dd>30.0</dd></div>
+                <div><dt>KTC</dt><dd>1,810</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 6.5, 2.7, 1.9, 0.7, 14.8, 0, 7.6, 2.4, 4.3, 11.9, 11.7, 6.4">
+                
+                  <span class="fz-bar" style="height: 20.3%" title="Week 1: 6.5"></span>
+                
+                  <span class="fz-bar" style="height: 8.4%" title="Week 2: 2.7"></span>
+                
+                  <span class="fz-bar" style="height: 5.9%" title="Week 3: 1.9"></span>
+                
+                  <span class="fz-bar" style="height: 4%" title="Week 4: 0.7"></span>
+                
+                  <span class="fz-bar" style="height: 46.2%" title="Week 5: 14.8"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 6: 0"></span>
+                
+                  <span class="fz-bar" style="height: 23.8%" title="Week 7: 7.6"></span>
+                
+                  <span class="fz-bar" style="height: 7.5%" title="Week 8: 2.4"></span>
+                
+                  <span class="fz-bar" style="height: 13.4%" title="Week 9: 4.3"></span>
+                
+                  <span class="fz-bar" style="height: 37.2%" title="Week 10: 11.9"></span>
+                
+                  <span class="fz-bar" style="height: 36.6%" title="Week 11: 11.7"></span>
+                
+                  <span class="fz-bar" style="height: 20.0%" title="Week 12: 6.4"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">A Cincinnati TV station asked in October how Samaje Perine is getting better with age. Folks, he&#39;s 31 and he has 30.0 points in his last three games. He costs 1,810, about a late fourth. It&#39;s a waiver claim with a handshake. Bo Knows Football needs a running back. Bo, this is your guy.</p>
+              <p class="fz-word"><b>The word</b> Cincinnati&#39;s FOX19 ran a piece in October on how he is getting better at 31.
+                <a href="https://www.fox19.com/2026/10/28/how-is-samaje-perine-getting-better-with-age/" rel="noopener" target="_blank">FOX19</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 4th</b>
+                  <small>1,810 vs 1,807</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>Buckeye Air Raid 4.09</b>
+                    <small>1,848 &#183; +38</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">4.09 &#183; 1,848 <em class="up">+38</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 11</span>
+                      <small>Zach Charbonnet at 7.8 a game; Jeremiyah Love has 2.3 since Week 5</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>LoUdPaXx President</b>
+                        <span class="fz-offer">4.07 &#183; 1,902 <em class="up">+92</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 7</span>
+                      <small>Cam Skattebo is questionable; MarShawn Lloyd is next at 5.3 a game</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Bo Knows Football</b>
+                        <span class="fz-offer">4.06 &#183; 1,925 <em class="up">+115</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 10</span>
+                      <small>Jaylen Warren: 15.6 points in the last four weeks</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> 6.4 a game for the season. The last three weeks may be the peak.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-11" style="--team: #a71930">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">MP</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/11559.jpg"
+                       alt="Michael Penix Jr." width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">11</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 2 of 5" aria-label="Heat 2 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-1">Holding the last seat</span></div>
+                  <h5 class="fz-name">Michael Penix Jr.</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-qb">QB</span>
+                    <span>ATL #9 &#183; 26</span>
+                  </p>
+                  <p class="fz-owner">On <b>Dirty Shorts</b> &#183; 6–6</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">Atlanta&#39;s starter. Dirty Shorts&#39; backup.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>13.9</dd></div>
+                <div><dt>QB rank</dt><dd>QB25</dd></div>
+                <div><dt>Last 3</dt><dd>23.0</dd></div>
+                <div><dt>KTC</dt><dd>3,144</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 0, 0, 15.04, 12.72, 14.4, 23.1, 20.42, 2.1, 14.48, 13.34, 0, 9.7">
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 1: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 2: 0"></span>
+                
+                  <span class="fz-bar" style="height: 47.0%" title="Week 3: 15.04"></span>
+                
+                  <span class="fz-bar" style="height: 39.8%" title="Week 4: 12.72"></span>
+                
+                  <span class="fz-bar" style="height: 45.0%" title="Week 5: 14.4"></span>
+                
+                  <span class="fz-bar" style="height: 72.2%" title="Week 6: 23.1"></span>
+                
+                  <span class="fz-bar" style="height: 63.8%" title="Week 7: 20.42"></span>
+                
+                  <span class="fz-bar" style="height: 6.6%" title="Week 8: 2.1"></span>
+                
+                  <span class="fz-bar" style="height: 45.2%" title="Week 9: 14.48"></span>
+                
+                  <span class="fz-bar" style="height: 41.7%" title="Week 10: 13.34"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 11: 0"></span>
+                
+                  <span class="fz-bar" style="height: 30.3%" title="Week 12: 9.7"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">He&#39;s starting for the Falcons a year after tearing his ACL, and he&#39;s on an SnS BENCH because Dirty Shorts already start Cousins and Herbert. That&#39;s 13.9 a game sitting in a drawer. Three contenders need a quarterback. Free the man.</p>
+              <p class="fz-word"><b>The word</b> Named Atlanta&#39;s starter for Week 3, with the Falcons 0–2, in his first start since tearing his ACL in November 2025.
+                <a href="https://www.nbcchicago.com/news/sports/nfl/falcons-michael-penix-jr-2026-debut-packers/" rel="noopener" target="_blank">NBC Chicago</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 2nd</b>
+                  <small>3,144 vs 3,238</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>OutForTheSeason 2.11</b>
+                    <small>3,170 &#183; +26</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>OutForTheSeason</b>
+                        <span class="fz-offer">2.11 &#183; 3,170 <em class="up">+26</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 7</span>
+                      <small>Shough out until 3 Jan; Kyler Murray hasn&#39;t scored since Week 8</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>aPukalypse Now</b>
+                        <span class="fz-offer">3.10 &#183; 2,541 <em class="down">-603</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; ranks 12</span>
+                      <small>Lamar on IR until 27 Dec; Drew Lock has 0 in the last two weeks</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">2.09 &#183; 3,329 <em class="up">+185</em></span>
+                      </div>
+                      <span class="fz-need">Needs QB &#183; Hurts on IR</span>
+                      <small>Hurts out for the year; Mason Rudolph has 10.8 points all season</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> He&#39;s 26, so he&#39;s the one Dirty Shorts may want for 2027. And he put up 9.7 last week.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-12" style="--team: #125740">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">AM</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/11625.jpg"
+                       alt="Adonai Mitchell" width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">12</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 1 of 5" aria-label="Heat 1 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-1">Holding the last seat</span></div>
+                  <h5 class="fz-name">Adonai Mitchell</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-wr">WR</span>
+                    <span>NYJ #15 &#183; 24</span>
+                  </p>
+                  <p class="fz-owner">On <b>Dirty Shorts</b> &#183; 6–6</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">Boom, bust, boom.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>11.0</dd></div>
+                <div><dt>WR rank</dt><dd>WR23</dd></div>
+                <div><dt>Last 3</dt><dd>25.4</dd></div>
+                <div><dt>KTC</dt><dd>3,193</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 7.5, 9.3, 0, 0, 0, 0, 0, 23.7, 0, 7.4, 4.0, 14.0">
+                
+                  <span class="fz-bar" style="height: 23.4%" title="Week 1: 7.5"></span>
+                
+                  <span class="fz-bar" style="height: 29.1%" title="Week 2: 9.3"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 3: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 4: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 5: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 6: 0"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 7: 0"></span>
+                
+                  <span class="fz-bar" style="height: 74.1%" title="Week 8: 23.7"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 9: 0"></span>
+                
+                  <span class="fz-bar" style="height: 23.1%" title="Week 10: 7.4"></span>
+                
+                  <span class="fz-bar" style="height: 12.5%" title="Week 11: 4.0"></span>
+                
+                  <span class="fz-bar" style="height: 43.8%" title="Week 12: 14.0"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">23.7 in Week 8. 14.0 in Week 12. A whole lot of nothing around them. Adonai Mitchell is a lottery ticket, and LoUdPaXx needs a receiver for about one more week, until Davante Adams is back. Scratch it and see.</p>
+              <p class="fz-word"><b>The word</b> No news to report. The game log tells it: five straight blank weeks from Week 3 to Week 7, then 23.7.
+                
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Late 2nd</b>
+                  <small>3,193 vs 3,238</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>OutForTheSeason 2.11</b>
+                    <small>3,170 &#183; -23</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>OutForTheSeason</b>
+                        <span class="fz-offer">2.11 &#183; 3,170 <em class="down">-23</em></span>
+                      </div>
+                      <span class="fz-need">Needs WR &#183; ranks 7</span>
+                      <small>Deebo Samuel is questionable; KC Concepcion Jr. is in the flex at 8.1 a game</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>LoUdPaXx President</b>
+                        <span class="fz-offer">2.07 &#183; 3,450 <em class="up">+257</em></span>
+                      </div>
+                      <span class="fz-need">Needs WR &#183; ranks 10</span>
+                      <small>Davante Adams on IR until 13 Dec; DK Metcalf starts at 8.0 a game</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> Those five straight blank weeks.</p>
+            </article>
+          
+            <article class="fz-card" id="rank-13" style="--team: #006778">
+              <div class="fz-card-top">
+                <div class="fz-photo">
+                  <span class="fz-initials" aria-hidden="true">CR</span>
+                  <img src="https://sleepercdn.com/content/nfl/players/10219.jpg"
+                       alt="Chris Rodriguez Jr." width="350" height="254" loading="lazy"
+                       referrerpolicy="no-referrer" onerror="this.remove()">
+                  <span class="fz-rank">13</span>
+                </div>
+                <div class="fz-id">
+                  <div class="fz-flags"><span class="fz-heat" title="Heat: 1 of 5" aria-label="Heat 1 of 5"><svg class="on" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg><svg class="" viewBox="0 0 12 16" width="11" height="14" aria-hidden="true"><path d="M6 0c1.2 3.2 4.6 5.3 4.6 9.7a4.6 4.6 0 0 1-9.2 0C1.4 7.6 2.4 6 3.6 5c0 2 1 3.2 2.4 3.4C5 5.6 5.1 2.6 6 0z"/></svg></span><span class="fz-avail fz-odds-1">Holding the last seat</span></div>
+                  <h5 class="fz-name">Chris Rodriguez Jr.</h5>
+                  <p class="fz-meta">
+                    <span class="pos pos-rb">RB</span>
+                    <span>JAX #24 &#183; 26</span>
+                  </p>
+                  <p class="fz-owner">On <b>Dirty Shorts</b> &#183; 6–6</p>
+                </div>
+              </div>
+
+              <p class="fz-headline">The handcuff to G.G.G&#39;s banged-up back.</p>
+
+              <dl class="fz-stats">
+                <div><dt>Pts/G</dt><dd>7.2</dd></div>
+                <div><dt>RB rank</dt><dd>RB42</dd></div>
+                <div><dt>Last 3</dt><dd>26.9</dd></div>
+                <div><dt>KTC</dt><dd>2,720</dd></div>
+              </dl>
+
+              <div class="fz-spark" role="img" aria-label="Points by week, Weeks 1 to 12: 2.3, 1.3, 9.7, 9.5, 1.6, 5.5, 0, 12.3, 10.2, 0.5, 4.6, 21.8">
+                
+                  <span class="fz-bar" style="height: 7.2%" title="Week 1: 2.3"></span>
+                
+                  <span class="fz-bar" style="height: 4.1%" title="Week 2: 1.3"></span>
+                
+                  <span class="fz-bar" style="height: 30.3%" title="Week 3: 9.7"></span>
+                
+                  <span class="fz-bar" style="height: 29.7%" title="Week 4: 9.5"></span>
+                
+                  <span class="fz-bar" style="height: 5.0%" title="Week 5: 1.6"></span>
+                
+                  <span class="fz-bar" style="height: 17.2%" title="Week 6: 5.5"></span>
+                
+                  <span class="fz-bar fz-bar-zero" style="height: 4%" title="Week 7: 0"></span>
+                
+                  <span class="fz-bar" style="height: 38.4%" title="Week 8: 12.3"></span>
+                
+                  <span class="fz-bar" style="height: 31.9%" title="Week 9: 10.2"></span>
+                
+                  <span class="fz-bar" style="height: 4%" title="Week 10: 0.5"></span>
+                
+                  <span class="fz-bar" style="height: 14.4%" title="Week 11: 4.6"></span>
+                
+                  <span class="fz-bar" style="height: 68.1%" title="Week 12: 21.8"></span>
+                
+              </div>
+              <div class="fz-spark-axis"><span>Wk 1</span><span>Points by week</span><span>Wk 12</span></div>
+
+              <p class="fz-take">Jacksonville signed him to share the backfield with Bhayshul Tuten. Tuten belongs to G.G.G, he&#39;s questionable, and he didn&#39;t score in Week 12, the week Rodriguez put up 21.8. That&#39;s how this works. With Tuten out, C-Rod is a starter. With Tuten back, he&#39;s a 7-a-game guy. Cheap enough to find out.</p>
+              <p class="fz-word"><b>The word</b> Jacksonville&#39;s first free-agent signing of 2026, on a two-year deal, brought in to split early downs with Tuten.
+                <a href="https://www.jaguars.com/news/k000591-jaguars-first-free-agent-acquisition-of-2026-rb-chris-rodriguez-jr" rel="noopener" target="_blank">Jaguars.com</a>
+              </p>
+
+              <div class="fz-return">
+                <div>
+                  <span>Price tag</span>
+                  <b>&#8776; 2027 Early 3rd</b>
+                  <small>2,720 vs 2,692</small>
+                </div>
+                
+                  <div class="fz-deal">
+                    <span>Closest offer</span>
+                    <b>Bo Knows Football 3.06</b>
+                    <small>2,607 &#183; -113</small>
+                  </div>
+                
+              </div>
+
+              <div class="fz-fits">
+                <p class="fz-fits-h">Potential fits</p>
+                <ul>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>Buckeye Air Raid</b>
+                        <span class="fz-offer">3.09 &#183; 2,556 <em class="down">-164</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 11</span>
+                      <small>Zach Charbonnet at 7.8 a game; Jeremiyah Love has 2.3 since Week 5</small>
+                    </li>
+                  
+                    <li class="">
+                      <div class="fz-fit-row">
+                        <b>LoUdPaXx President</b>
+                        <span class="fz-offer">3.07 &#183; 2,587 <em class="down">-133</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 7</span>
+                      <small>Cam Skattebo is questionable; MarShawn Lloyd is next at 5.3 a game</small>
+                    </li>
+                  
+                    <li class="is-best">
+                      <div class="fz-fit-row">
+                        <b>Bo Knows Football</b>
+                        <span class="fz-offer">3.06 &#183; 2,607 <em class="down">-113</em></span>
+                      </div>
+                      <span class="fz-need">Needs RB &#183; ranks 10</span>
+                      <small>Jaylen Warren: 15.6 points in the last four weeks</small>
+                    </li>
+                  
+                </ul>
+              </div>
+
+              <p class="fz-risk"><b>Risk</b> 7.2 a game for the season. Week 12 may be a one-off.</p>
+            </article>
+          
+        </div>
+      
+    </section>
+
+    
+      <section class="fz-section">
+        <div class="fz-special">
+          <p class="fz-special-kicker">Combo meal</p>
+          <h3>The Minnesota Special</h3>
+          <p>Three Vikings, on three different SnS sellers. Kirk Cousins throws to T.J. Hockenson and hands off to Aaron Jones every Sunday. Buy all three and you&#39;ve rented an NFL offense, for less KTC than Josh Allen alone (9,796).</p>
+          <div class="fz-special-row">
+            
+              <a class="fz-special-p" href="#rank-6">
+                <span class="fz-special-photo"><span>KC</span><img src="https://sleepercdn.com/content/nfl/players/1166.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span>
+                <b>Kirk Cousins</b>
+                <small>QB &#183; on Dirty Shorts &#183; 3,066</small>
+              </a>
+            
+              <a class="fz-special-p" href="#rank-2">
+                <span class="fz-special-photo"><span>TH</span><img src="https://sleepercdn.com/content/nfl/players/5844.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span>
+                <b>T.J. Hockenson</b>
+                <small>TE &#183; on Emergency Room &#183; 3,039</small>
+              </a>
+            
+              <a class="fz-special-p" href="#rank-7">
+                <span class="fz-special-photo"><span>AJ</span><img src="https://sleepercdn.com/content/nfl/players/4199.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span>
+                <b>Aaron Jones Sr.</b>
+                <small>RB &#183; on Allen or Nothing &#183; 2,422</small>
+              </a>
+            
+          </div>
+          <dl class="fz-special-sum">
+            <div><dt>Together</dt><dd>37.2<small>points a game</small></dd></div>
+            <div><dt>KTC</dt><dd>8,527<small>Josh Allen alone: 9,796</small></dd></div>
+          </dl>
+        </div>
+      </section>
+    
+
+    <section class="fz-section">
+      <h3 class="fz-h3">Market map <span>where every contender ranks, from the league app's current-value view</span></h3>
+      <div class="fz-map-wrap">
+        <table class="fz-map">
+          <thead>
+            <tr><th>Team</th><th class="num">QB</th><th class="num">RB</th><th class="num">WR</th><th class="num">TE</th></tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td class="player-name">Gronkamole and Chips<small>9–3 &#183; 1st</small></td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    3
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    3
+                  </td>
+                
+                  <td class="num fz-cell fz-rmid">
+                    6
+                  </td>
+                
+                  <td class="num fz-cell fz-rmid is-need">
+                    8<i>need</i>
+                  </td>
+                
+              </tr>
+            
+              <tr>
+                <td class="player-name">OutForTheSeason<small>8–4 &#183; 2nd</small></td>
+                
+                  <td class="num fz-cell fz-rmid is-need">
+                    7<i>need</i>
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    2
+                  </td>
+                
+                  <td class="num fz-cell fz-rmid is-need">
+                    7<i>need</i>
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    4
+                  </td>
+                
+              </tr>
+            
+              <tr>
+                <td class="player-name">aPukalypse Now<small>8–4 &#183; 3rd</small></td>
+                
+                  <td class="num fz-cell fz-rbad is-need">
+                    12<i>need</i>
+                  </td>
+                
+                  <td class="num fz-cell fz-rmid">
+                    6
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    2
+                  </td>
+                
+                  <td class="num fz-cell fz-rbad is-need">
+                    12<i>need</i>
+                  </td>
+                
+              </tr>
+            
+              <tr>
+                <td class="player-name">Buckeye Air Raid<small>8–4 &#183; 4th</small></td>
+                
+                  <td class="num fz-cell fz-rmid is-need">
+                    5<i>need</i>
+                  </td>
+                
+                  <td class="num fz-cell fz-rbad is-need">
+                    11<i>need</i>
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    4
+                  </td>
+                
+                  <td class="num fz-cell fz-rmid">
+                    6
+                  </td>
+                
+              </tr>
+            
+              <tr>
+                <td class="player-name">G.G.G<small>7–5 &#183; 5th</small></td>
+                
+                  <td class="num fz-cell fz-rmid">
+                    6
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    1
+                  </td>
+                
+                  <td class="num fz-cell fz-rmid">
+                    5
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    2
+                  </td>
+                
+              </tr>
+            
+              <tr>
+                <td class="player-name">LoUdPaXx President<small>7–5 &#183; 6th</small></td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    2
+                  </td>
+                
+                  <td class="num fz-cell fz-rmid is-need">
+                    7<i>need</i>
+                  </td>
+                
+                  <td class="num fz-cell fz-rbad is-need">
+                    10<i>need</i>
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    1
+                  </td>
+                
+              </tr>
+            
+              <tr>
+                <td class="player-name">Bo Knows Football<small>6–6 &#183; 7th</small></td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    4
+                  </td>
+                
+                  <td class="num fz-cell fz-rbad is-need">
+                    10<i>need</i>
+                  </td>
+                
+                  <td class="num fz-cell fz-rgood">
+                    3
+                  </td>
+                
+                  <td class="num fz-cell fz-rbad is-need">
+                    9<i>need</i>
+                  </td>
+                
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+      <p class="fz-map-note">1 is the best room in the league, 12 the worst. A lit cell is a need, including Buckeye Air Raid's QB room, added by hand because Jalen Hurts is out for the year.</p>
+    </section>
+
+    <section class="fz-section">
+      <h3 class="fz-h3">War chests <span>the 2027 picks each contender can spend</span></h3>
+      <div class="fz-chests">
+        
+          <div class="fz-chest">
+            <div class="fz-seller-head"><b>Gronkamole and Chips</b><span>9–3 &#183; 1st</span></div>
+            <div class="fz-chips">
+              
+                <span class="fz-chip"><b>1.12</b>4,491</span>
+              
+                <span class="fz-chip"><b>2.12</b>3,033</span>
+              
+                <span class="fz-chip"><b>3.12</b>2,332</span>
+              
+                <span class="fz-chip"><b>4.12</b>1,807</span>
+              
+            </div>
+            
+          </div>
+        
+          <div class="fz-chest">
+            <div class="fz-seller-head"><b>OutForTheSeason</b><span>8–4 &#183; 2nd</span></div>
+            <div class="fz-chips">
+              
+                <span class="fz-chip"><b>1.11</b>4,726</span>
+              
+                <span class="fz-chip"><b>2.11</b>3,170</span>
+              
+                <span class="fz-chip"><b>3.11</b>2,466</span>
+              
+                <span class="fz-chip"><b>4.11</b>1,807</span>
+              
+            </div>
+            
+          </div>
+        
+          <div class="fz-chest">
+            <div class="fz-seller-head"><b>aPukalypse Now</b><span>8–4 &#183; 3rd</span></div>
+            <div class="fz-chips">
+              
+                <span class="fz-chip"><b>1.10</b>4,924</span>
+              
+                <span class="fz-chip"><b>3.10</b>2,541</span>
+              
+                <span class="fz-chip"><b>4.10</b>1,820</span>
+              
+            </div>
+            
+              <p class="fz-chest-note">No 2027 2nd to spend.</p>
+            
+          </div>
+        
+          <div class="fz-chest">
+            <div class="fz-seller-head"><b>Buckeye Air Raid</b><span>8–4 &#183; 4th</span></div>
+            <div class="fz-chips">
+              
+                <span class="fz-chip"><b>1.09</b>5,084</span>
+              
+                <span class="fz-chip"><b>2.09</b>3,329</span>
+              
+                <span class="fz-chip"><b>3.09</b>2,556</span>
+              
+                <span class="fz-chip"><b>4.09</b>1,848</span>
+              
+            </div>
+            
+          </div>
+        
+          <div class="fz-chest">
+            <div class="fz-seller-head"><b>LoUdPaXx President</b><span>7–5 &#183; 6th</span></div>
+            <div class="fz-chips">
+              
+                <span class="fz-chip"><b>1.07</b>5,406</span>
+              
+                <span class="fz-chip"><b>2.07</b>3,450</span>
+              
+                <span class="fz-chip"><b>3.07</b>2,587</span>
+              
+                <span class="fz-chip"><b>4.07</b>1,902</span>
+              
+            </div>
+            
+          </div>
+        
+          <div class="fz-chest">
+            <div class="fz-seller-head"><b>Bo Knows Football</b><span>6–6 &#183; 7th</span></div>
+            <div class="fz-chips">
+              
+                <span class="fz-chip"><b>1.06</b>5,622</span>
+              
+                <span class="fz-chip"><b>2.06</b>3,533</span>
+              
+                <span class="fz-chip"><b>3.06</b>2,607</span>
+              
+                <span class="fz-chip"><b>4.06</b>1,925</span>
+              
+            </div>
+            
+          </div>
+        
+      </div>
+    </section>
+
+    <footer class="fz-colophon">
+      <p>Points are fantasy points in SnS scoring from Yahoo, Weeks 1 to 12. Points per game counts only weeks a player scored, so byes and missed games don&#39;t drag the average down. Positional ranks are by points per game among rostered SnS players with five or more scoring weeks. KTC values and the generic 2027 pick prices are KTC&#39;s on 1 December. Each team&#39;s own 2027 picks are priced as on the site&#39;s 2027 Pick Rankings page, projected from today&#39;s standings in reverse. The closest offer is the single pick nearest the player&#39;s KTC value; a minus means the buyer needs to add a little. Injury dates are KTC&#39;s tags on 1 December. News lines link to their reporting. Headshots: Sleeper. Board order, tiers and heat are editorial: they blend how much a player helps a contender over the last five weeks with how likely his team is to sell.</p>
+      
+        <p class="fz-sources"><b>Reporting</b>
+          <a href="https://abc7news.com/post/49ers-wr-mike-evans-achilles-tendinitis-injury-explained/20045864/" rel="noopener" target="_blank">ABC7 News</a> · <a href="https://www.vikings.com/news/longform/rock-solid-tj-hockenson-reliable-in-multiple-roles" rel="noopener" target="_blank">Vikings.com</a> · <a href="https://abc30.com/post/sources-vikings-have-identified-raiders-qb-kirk-cousins-prime-trade-target/20030569/" rel="noopener" target="_blank">ABC30</a> · <a href="https://www.tsn.ca/nfl/article/smith-remains-jets-qb1-despite-ankle-injury-coach-glenn-says-n1-50502082/" rel="noopener" target="_blank">TSN</a> · <a href="https://www.ajc.com/news/2026/09/baker-mayfield-is-expected-to-miss-at-least-3-weeks-after-dislocating-his-right-thumb/" rel="noopener" target="_blank">AJC</a> · <a href="https://fox29.com/sports/eagles-sign-qb-joe-milton-off-cowboys-practice-squad-hurts-sidelined-mckee-starting" rel="noopener" target="_blank">FOX 29</a> · <a href="https://www.inquirer.com/eagles/joe-milton-starting-quarterback-eagles-week-9-20261104.html" rel="noopener" target="_blank">Philadelphia Inquirer</a> · <a href="https://www.tsn.ca/nfl/article/report-vikings-want-to-keep-cousins-talked-to-qb-about-staying-in-2027-n1-50484865/" rel="noopener" target="_blank">TSN</a> · <a href="https://www.espn.com/nfl/player/_/id/3042519" rel="noopener" target="_blank">ESPN</a> · <a href="https://www.skysports.com/nfl/news/12118/13517391/travis-kelce-kansas-city-chiefs-tight-end-set-to-play-14th-season-in-nfl-despite-retirement-rumours" rel="noopener" target="_blank">Sky Sports</a> · <a href="https://www.tsn.ca/nfl/article/commanders-place-starting-rb-croskey-merritt-groin-on-ir-n1-50221053/" rel="noopener" target="_blank">TSN</a> · <a href="https://www.fox19.com/2026/10/28/how-is-samaje-perine-getting-better-with-age/" rel="noopener" target="_blank">FOX19</a> · <a href="https://www.nbcchicago.com/news/sports/nfl/falcons-michael-penix-jr-2026-debut-packers/" rel="noopener" target="_blank">NBC Chicago</a> · <a href="https://www.jaguars.com/news/k000591-jaguars-first-free-agent-acquisition-of-2026-rb-chris-rodriguez-jr" rel="noopener" target="_blank">Jaguars.com</a>
+        </p>
+      
+    </footer>
+  </article>
+  
+  
+    <div class="wu-pager">
+      
+        <a class="wu-older" href="2026-week-13.html">
+          <small>&#8592; Older &#183; Week 13 2026</small>
+          Eight days left. The bottom five are OPEN for business.
+        </a>
+      
+      
+    </div>
+  
+
+
+  <script>
+    // The clock is decoration over a static page: without script it still
+    // shows the day count from export time.
+    (function () {
+      var clock = document.querySelector(".fz-clock");
+      if (!clock) return;
+      var target = Date.parse(clock.getAttribute("data-target"));
+      var units = {};
+      ["d", "h", "m", "s"].forEach(function (u) { units[u] = clock.querySelector('[data-unit="' + u + '"]'); });
+      var label = clock.querySelector(".fz-clock-label");
+      function pad(n) { return (n < 10 ? "0" : "") + n; }
+      function tick() {
+        var left = Math.floor((target - Date.now()) / 1000);
+        if (left <= 0) {
+          clock.classList.add("is-over");
+          label.textContent = left > -86400 ? "It's deadline day" : "The deadline has passed";
+          left = 0;
+        }
+        units.d.textContent = Math.floor(left / 86400);
+        units.h.textContent = pad(Math.floor(left % 86400 / 3600));
+        units.m.textContent = pad(Math.floor(left % 3600 / 60));
+        units.s.textContent = pad(left % 60);
+      }
+      tick();
+      setInterval(tick, 1000);
+    })();
+  </script>
+
+    </main>
+
+    
+  </body>
+</html>
